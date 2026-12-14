@@ -1,0 +1,463 @@
+{
+  "ok": true,
+  "euler_list_length": 65,
+  "details": [
+    {
+      "n": 1,
+      "D": -4,
+      "class_number": 1,
+      "ambiguous_forms": 1,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 2,
+      "D": -8,
+      "class_number": 1,
+      "ambiguous_forms": 1,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 3,
+      "D": -12,
+      "class_number": 1,
+      "ambiguous_forms": 1,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 4,
+      "D": -16,
+      "class_number": 1,
+      "ambiguous_forms": 1,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 5,
+      "D": -20,
+      "class_number": 2,
+      "ambiguous_forms": 2,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 6,
+      "D": -24,
+      "class_number": 2,
+      "ambiguous_forms": 2,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 7,
+      "D": -28,
+      "class_number": 1,
+      "ambiguous_forms": 1,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 8,
+      "D": -32,
+      "class_number": 2,
+      "ambiguous_forms": 2,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 9,
+      "D": -36,
+      "class_number": 2,
+      "ambiguous_forms": 2,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 10,
+      "D": -40,
+      "class_number": 2,
+      "ambiguous_forms": 2,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 12,
+      "D": -48,
+      "class_number": 2,
+      "ambiguous_forms": 2,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 13,
+      "D": -52,
+      "class_number": 2,
+      "ambiguous_forms": 2,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 15,
+      "D": -60,
+      "class_number": 2,
+      "ambiguous_forms": 2,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 16,
+      "D": -64,
+      "class_number": 2,
+      "ambiguous_forms": 2,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 18,
+      "D": -72,
+      "class_number": 2,
+      "ambiguous_forms": 2,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 21,
+      "D": -84,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 22,
+      "D": -88,
+      "class_number": 2,
+      "ambiguous_forms": 2,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 24,
+      "D": -96,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 25,
+      "D": -100,
+      "class_number": 2,
+      "ambiguous_forms": 2,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 28,
+      "D": -112,
+      "class_number": 2,
+      "ambiguous_forms": 2,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 30,
+      "D": -120,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 33,
+      "D": -132,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 37,
+      "D": -148,
+      "class_number": 2,
+      "ambiguous_forms": 2,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 40,
+      "D": -160,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 42,
+      "D": -168,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 45,
+      "D": -180,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 48,
+      "D": -192,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 57,
+      "D": -228,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 58,
+      "D": -232,
+      "class_number": 2,
+      "ambiguous_forms": 2,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 60,
+      "D": -240,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 70,
+      "D": -280,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 72,
+      "D": -288,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 78,
+      "D": -312,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 85,
+      "D": -340,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 88,
+      "D": -352,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 93,
+      "D": -372,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 102,
+      "D": -408,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 105,
+      "D": -420,
+      "class_number": 8,
+      "ambiguous_forms": 8,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 112,
+      "D": -448,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 120,
+      "D": -480,
+      "class_number": 8,
+      "ambiguous_forms": 8,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 130,
+      "D": -520,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 133,
+      "D": -532,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 165,
+      "D": -660,
+      "class_number": 8,
+      "ambiguous_forms": 8,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 168,
+      "D": -672,
+      "class_number": 8,
+      "ambiguous_forms": 8,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 177,
+      "D": -708,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 190,
+      "D": -760,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 210,
+      "D": -840,
+      "class_number": 8,
+      "ambiguous_forms": 8,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 232,
+      "D": -928,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 240,
+      "D": -960,
+      "class_number": 8,
+      "ambiguous_forms": 8,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 253,
+      "D": -1012,
+      "class_number": 4,
+      "ambiguous_forms": 4,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 273,
+      "D": -1092,
+      "class_number": 8,
+      "ambiguous_forms": 8,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 280,
+      "D": -1120,
+      "class_number": 8,
+      "ambiguous_forms": 8,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 312,
+      "D": -1248,
+      "class_number": 8,
+      "ambiguous_forms": 8,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 330,
+      "D": -1320,
+      "class_number": 8,
+      "ambiguous_forms": 8,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 345,
+      "D": -1380,
+      "class_number": 8,
+      "ambiguous_forms": 8,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 357,
+      "D": -1428,
+      "class_number": 8,
+      "ambiguous_forms": 8,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 385,
+      "D": -1540,
+      "class_number": 8,
+      "ambiguous_forms": 8,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 408,
+      "D": -1632,
+      "class_number": 8,
+      "ambiguous_forms": 8,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 462,
+      "D": -1848,
+      "class_number": 8,
+      "ambiguous_forms": 8,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 520,
+      "D": -2080,
+      "class_number": 8,
+      "ambiguous_forms": 8,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 760,
+      "D": -3040,
+      "class_number": 8,
+      "ambiguous_forms": 8,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 840,
+      "D": -3360,
+      "class_number": 16,
+      "ambiguous_forms": 16,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 1320,
+      "D": -5280,
+      "class_number": 16,
+      "ambiguous_forms": 16,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 1365,
+      "D": -5460,
+      "class_number": 16,
+      "ambiguous_forms": 16,
+      "exponent_divides_2": true
+    },
+    {
+      "n": 1848,
+      "D": -7392,
+      "class_number": 16,
+      "ambiguous_forms": 16,
+      "exponent_divides_2": true
+    }
+  ],
+  "scan_equals_euler": true,
+  "scanned_count": 65
+}

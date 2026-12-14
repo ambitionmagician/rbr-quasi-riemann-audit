@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this audit package, please cite it using these metadata."
+type: software
+title: "RBR Audit Package: The Quasi-Riemann Hypothesis"
+version: 1.0.0
+date-released: 2026-12-14
+abstract: >-
+  Automated triage of the OpenAI Math Release preprint "The Quasi-Riemann
+  Hypothesis" (5 October 2026): lemma dependency graph, finite arithmetic
+  checks, exponent ledger, idoneal list check, ranked open proof obligations,
+  and limitations. All source papers are unrefereed preprints; this audit is
+  triage, not verification of correctness.
+authors:
+  - family-names: Jensen
+    given-names: Brent Allen
+    orcid: "https://orcid.org/0009-0007-1004-0742"
+    affiliation: "Radical Blueprinting Research"
+    email: "ambitionmagician@gmail.com"
+    website: "https://radicalblueprintingresearch.org"
+keywords:
+  - number theory
+  - zeta functions
+  - Dirichlet L-functions
+  - quasi-Riemann hypothesis
+  - proof audit
+  - automated triage
+  - reproducible research
+license: CC-BY-4.0
+doi: "10.5281/zenodo.25216626"
+repository-code: "https://github.com/ambitionmagician/rbr-quasi-riemann-audit"
+references:
+  - type: article
+    title: "The Quasi-Riemann Hypothesis"
+    authors:
+      - name: "OpenAI"
+    year: 2026
+    url: "https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf"
+    notes: "OpenAI Math Release preprint, 5 October 2026. Unrefereed. Not included in this package."

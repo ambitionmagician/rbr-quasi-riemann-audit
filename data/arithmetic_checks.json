@@ -1,0 +1,4506 @@
+{
+  "total": 747,
+  "failures": 0,
+  "groups": {
+    "setup": {
+      "total": 3,
+      "failed": 0
+    },
+    "A": {
+      "total": 432,
+      "failed": 0
+    },
+    "C": {
+      "total": 264,
+      "failed": 0
+    },
+    "D": {
+      "total": 48,
+      "failed": 0
+    }
+  },
+  "checks": [
+    {
+      "group": "setup",
+      "name": "primary primes of norm <= 31",
+      "ok": true,
+      "detail": "8 primes: [(-2, -3), (1, 3), (1, -3), (4, 3), (-5, -3), (-2, 3), (-5, -6), (1, 6)]"
+    },
+    {
+      "group": "setup",
+      "name": "additive character e(t/pi) = exp(-2*pi*i*b*t/q)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "setup",
+      "name": "squarefree test elements built",
+      "ok": true,
+      "detail": "36 elements"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(-2, -3) (N=7)]",
+      "ok": true,
+      "detail": "error=4.58e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(-2, -3) (N=7)]",
+      "ok": true,
+      "detail": "error=6.68e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(-2, -3) (N=7)]",
+      "ok": true,
+      "detail": "error=3.68e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(-2, -3) (N=7)]",
+      "ok": true,
+      "detail": "error=6.28e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(-2, -3) (N=7)]",
+      "ok": true,
+      "detail": "error=2.07e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(-2, -3) (N=7)]",
+      "ok": true,
+      "detail": "error=2.25e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(-2, -3) (N=7)]",
+      "ok": true,
+      "detail": "error=2.10e-17"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(-2, -3) (N=7)]",
+      "ok": true,
+      "detail": "error=2.22e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(-2, -3) (N=7)]",
+      "ok": true,
+      "detail": "error=2.48e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(-2, -3) (N=7)]",
+      "ok": true,
+      "detail": "error=8.95e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(-2, -3) (N=7)]",
+      "ok": true,
+      "detail": "error=2.03e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(-2, -3) (N=7)]",
+      "ok": true,
+      "detail": "error=7.97e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(1, 3) (N=7)]",
+      "ok": true,
+      "detail": "error=2.37e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(1, 3) (N=7)]",
+      "ok": true,
+      "detail": "error=6.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(1, 3) (N=7)]",
+      "ok": true,
+      "detail": "error=2.52e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(1, 3) (N=7)]",
+      "ok": true,
+      "detail": "error=8.33e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(1, 3) (N=7)]",
+      "ok": true,
+      "detail": "error=2.65e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(1, 3) (N=7)]",
+      "ok": true,
+      "detail": "error=1.11e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(1, 3) (N=7)]",
+      "ok": true,
+      "detail": "error=2.10e-17"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(1, 3) (N=7)]",
+      "ok": true,
+      "detail": "error=6.47e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(1, 3) (N=7)]",
+      "ok": true,
+      "detail": "error=7.22e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(1, 3) (N=7)]",
+      "ok": true,
+      "detail": "error=2.24e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(1, 3) (N=7)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(1, 3) (N=7)]",
+      "ok": true,
+      "detail": "error=9.03e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(1, -3) (N=13)]",
+      "ok": true,
+      "detail": "error=6.68e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(1, -3) (N=13)]",
+      "ok": true,
+      "detail": "error=4.97e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(1, -3) (N=13)]",
+      "ok": true,
+      "detail": "error=8.97e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(1, -3) (N=13)]",
+      "ok": true,
+      "detail": "error=1.58e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(1, -3) (N=13)]",
+      "ok": true,
+      "detail": "error=2.67e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(1, -3) (N=13)]",
+      "ok": true,
+      "detail": "error=3.51e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(1, -3) (N=13)]",
+      "ok": true,
+      "detail": "error=3.89e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(1, -3) (N=13)]",
+      "ok": true,
+      "detail": "error=4.71e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(1, -3) (N=13)]",
+      "ok": true,
+      "detail": "error=3.33e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(1, -3) (N=13)]",
+      "ok": true,
+      "detail": "error=3.38e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(1, -3) (N=13)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(1, -3) (N=13)]",
+      "ok": true,
+      "detail": "error=6.86e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(4, 3) (N=13)]",
+      "ok": true,
+      "detail": "error=5.98e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(4, 3) (N=13)]",
+      "ok": true,
+      "detail": "error=8.67e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(4, 3) (N=13)]",
+      "ok": true,
+      "detail": "error=9.07e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(4, 3) (N=13)]",
+      "ok": true,
+      "detail": "error=1.54e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(4, 3) (N=13)]",
+      "ok": true,
+      "detail": "error=4.00e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(4, 3) (N=13)]",
+      "ok": true,
+      "detail": "error=2.19e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(4, 3) (N=13)]",
+      "ok": true,
+      "detail": "error=3.33e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(4, 3) (N=13)]",
+      "ok": true,
+      "detail": "error=1.63e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(4, 3) (N=13)]",
+      "ok": true,
+      "detail": "error=1.61e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(4, 3) (N=13)]",
+      "ok": true,
+      "detail": "error=1.02e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(4, 3) (N=13)]",
+      "ok": true,
+      "detail": "error=1.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(4, 3) (N=13)]",
+      "ok": true,
+      "detail": "error=4.54e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(-5, -3) (N=19)]",
+      "ok": true,
+      "detail": "error=3.55e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(-5, -3) (N=19)]",
+      "ok": true,
+      "detail": "error=9.23e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(-5, -3) (N=19)]",
+      "ok": true,
+      "detail": "error=2.70e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(-5, -3) (N=19)]",
+      "ok": true,
+      "detail": "error=4.44e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(-5, -3) (N=19)]",
+      "ok": true,
+      "detail": "error=1.34e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(-5, -3) (N=19)]",
+      "ok": true,
+      "detail": "error=1.12e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(-5, -3) (N=19)]",
+      "ok": true,
+      "detail": "error=1.02e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(-5, -3) (N=19)]",
+      "ok": true,
+      "detail": "error=3.72e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(-5, -3) (N=19)]",
+      "ok": true,
+      "detail": "error=3.51e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(-5, -3) (N=19)]",
+      "ok": true,
+      "detail": "error=1.11e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(-5, -3) (N=19)]",
+      "ok": true,
+      "detail": "error=2.48e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(-5, -3) (N=19)]",
+      "ok": true,
+      "detail": "error=7.13e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(-2, 3) (N=19)]",
+      "ok": true,
+      "detail": "error=1.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(-2, 3) (N=19)]",
+      "ok": true,
+      "detail": "error=1.02e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(-2, 3) (N=19)]",
+      "ok": true,
+      "detail": "error=5.12e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(-2, 3) (N=19)]",
+      "ok": true,
+      "detail": "error=8.95e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(-2, 3) (N=19)]",
+      "ok": true,
+      "detail": "error=1.33e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(-2, 3) (N=19)]",
+      "ok": true,
+      "detail": "error=2.19e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(-2, 3) (N=19)]",
+      "ok": true,
+      "detail": "error=7.53e-17"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(-2, 3) (N=19)]",
+      "ok": true,
+      "detail": "error=1.11e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(-2, 3) (N=19)]",
+      "ok": true,
+      "detail": "error=1.34e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(-2, 3) (N=19)]",
+      "ok": true,
+      "detail": "error=5.98e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(-2, 3) (N=19)]",
+      "ok": true,
+      "detail": "error=3.06e-17"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(-2, 3) (N=19)]",
+      "ok": true,
+      "detail": "error=1.30e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(-5, -6) (N=31)]",
+      "ok": true,
+      "detail": "error=1.17e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(-5, -6) (N=31)]",
+      "ok": true,
+      "detail": "error=5.10e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(-5, -6) (N=31)]",
+      "ok": true,
+      "detail": "error=5.18e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(-5, -6) (N=31)]",
+      "ok": true,
+      "detail": "error=1.49e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(-5, -6) (N=31)]",
+      "ok": true,
+      "detail": "error=1.63e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(-5, -6) (N=31)]",
+      "ok": true,
+      "detail": "error=5.98e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(-5, -6) (N=31)]",
+      "ok": true,
+      "detail": "error=2.69e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(-5, -6) (N=31)]",
+      "ok": true,
+      "detail": "error=4.58e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(-5, -6) (N=31)]",
+      "ok": true,
+      "detail": "error=1.18e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(-5, -6) (N=31)]",
+      "ok": true,
+      "detail": "error=1.20e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(-5, -6) (N=31)]",
+      "ok": true,
+      "detail": "error=1.84e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(-5, -6) (N=31)]",
+      "ok": true,
+      "detail": "error=8.25e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(1, 6) (N=31)]",
+      "ok": true,
+      "detail": "error=7.33e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(1, 6) (N=31)]",
+      "ok": true,
+      "detail": "error=2.26e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(1, 6) (N=31)]",
+      "ok": true,
+      "detail": "error=5.58e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(1, 6) (N=31)]",
+      "ok": true,
+      "detail": "error=1.46e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(1, 6) (N=31)]",
+      "ok": true,
+      "detail": "error=1.91e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(1, 6) (N=31)]",
+      "ok": true,
+      "detail": "error=2.23e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(1, 6) (N=31)]",
+      "ok": true,
+      "detail": "error=2.57e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(1, 6) (N=31)]",
+      "ok": true,
+      "detail": "error=7.55e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(1, 6) (N=31)]",
+      "ok": true,
+      "detail": "error=4.82e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(1, 6) (N=31)]",
+      "ok": true,
+      "detail": "error=9.50e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(1, 6) (N=31)]",
+      "ok": true,
+      "detail": "error=6.12e-17"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(1, 6) (N=31)]",
+      "ok": true,
+      "detail": "error=1.24e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(-11, -6) (N=91)]",
+      "ok": true,
+      "detail": "error=4.16e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(-11, -6) (N=91)]",
+      "ok": true,
+      "detail": "error=9.42e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(-11, -6) (N=91)]",
+      "ok": true,
+      "detail": "error=6.81e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(-11, -6) (N=91)]",
+      "ok": true,
+      "detail": "error=1.41e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(-11, -6) (N=91)]",
+      "ok": true,
+      "detail": "error=1.36e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(-11, -6) (N=91)]",
+      "ok": true,
+      "detail": "error=2.45e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(-11, -6) (N=91)]",
+      "ok": true,
+      "detail": "error=3.88e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(-11, -6) (N=91)]",
+      "ok": true,
+      "detail": "error=4.58e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(-11, -6) (N=91)]",
+      "ok": true,
+      "detail": "error=4.46e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(-11, -6) (N=91)]",
+      "ok": true,
+      "detail": "error=1.25e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(-11, -6) (N=91)]",
+      "ok": true,
+      "detail": "error=6.12e-17"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(-11, -6) (N=91)]",
+      "ok": true,
+      "detail": "error=1.13e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(1, -9) (N=91)]",
+      "ok": true,
+      "detail": "error=4.45e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(1, -9) (N=91)]",
+      "ok": true,
+      "detail": "error=8.95e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(1, -9) (N=91)]",
+      "ok": true,
+      "detail": "error=4.73e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(1, -9) (N=91)]",
+      "ok": true,
+      "detail": "error=2.25e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(1, -9) (N=91)]",
+      "ok": true,
+      "detail": "error=3.37e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(1, -9) (N=91)]",
+      "ok": true,
+      "detail": "error=3.03e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(1, -9) (N=91)]",
+      "ok": true,
+      "detail": "error=3.16e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(1, -9) (N=91)]",
+      "ok": true,
+      "detail": "error=1.97e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(1, -9) (N=91)]",
+      "ok": true,
+      "detail": "error=1.91e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(1, -9) (N=91)]",
+      "ok": true,
+      "detail": "error=1.72e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(1, -9) (N=91)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(1, -9) (N=91)]",
+      "ok": true,
+      "detail": "error=3.48e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(1, 12) (N=133)]",
+      "ok": true,
+      "detail": "error=6.66e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(1, 12) (N=133)]",
+      "ok": true,
+      "detail": "error=1.70e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(1, 12) (N=133)]",
+      "ok": true,
+      "detail": "error=1.25e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(1, 12) (N=133)]",
+      "ok": true,
+      "detail": "error=2.02e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(1, 12) (N=133)]",
+      "ok": true,
+      "detail": "error=3.19e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(1, 12) (N=133)]",
+      "ok": true,
+      "detail": "error=3.43e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(1, 12) (N=133)]",
+      "ok": true,
+      "detail": "error=4.09e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(1, 12) (N=133)]",
+      "ok": true,
+      "detail": "error=8.46e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(1, 12) (N=133)]",
+      "ok": true,
+      "detail": "error=8.89e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(1, 12) (N=133)]",
+      "ok": true,
+      "detail": "error=4.74e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(1, 12) (N=133)]",
+      "ok": true,
+      "detail": "error=1.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(1, 12) (N=133)]",
+      "ok": true,
+      "detail": "error=2.12e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(13, 9) (N=133)]",
+      "ok": true,
+      "detail": "error=1.02e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(13, 9) (N=133)]",
+      "ok": true,
+      "detail": "error=9.93e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(13, 9) (N=133)]",
+      "ok": true,
+      "detail": "error=1.17e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(13, 9) (N=133)]",
+      "ok": true,
+      "detail": "error=1.72e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(13, 9) (N=133)]",
+      "ok": true,
+      "detail": "error=2.54e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(13, 9) (N=133)]",
+      "ok": true,
+      "detail": "error=2.49e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(13, 9) (N=133)]",
+      "ok": true,
+      "detail": "error=3.69e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(13, 9) (N=133)]",
+      "ok": true,
+      "detail": "error=1.95e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(13, 9) (N=133)]",
+      "ok": true,
+      "detail": "error=1.89e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(13, 9) (N=133)]",
+      "ok": true,
+      "detail": "error=2.03e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(13, 9) (N=133)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(13, 9) (N=133)]",
+      "ok": true,
+      "detail": "error=1.61e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(-8, 9) (N=217)]",
+      "ok": true,
+      "detail": "error=9.99e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(-8, 9) (N=217)]",
+      "ok": true,
+      "detail": "error=6.28e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(-8, 9) (N=217)]",
+      "ok": true,
+      "detail": "error=1.34e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(-8, 9) (N=217)]",
+      "ok": true,
+      "detail": "error=2.18e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(-8, 9) (N=217)]",
+      "ok": true,
+      "detail": "error=4.04e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(-8, 9) (N=217)]",
+      "ok": true,
+      "detail": "error=3.13e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(-8, 9) (N=217)]",
+      "ok": true,
+      "detail": "error=5.08e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(-8, 9) (N=217)]",
+      "ok": true,
+      "detail": "error=9.49e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(-8, 9) (N=217)]",
+      "ok": true,
+      "detail": "error=1.02e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(-8, 9) (N=217)]",
+      "ok": true,
+      "detail": "error=1.42e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(-8, 9) (N=217)]",
+      "ok": true,
+      "detail": "error=1.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(-8, 9) (N=217)]",
+      "ok": true,
+      "detail": "error=1.25e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(16, 3) (N=217)]",
+      "ok": true,
+      "detail": "error=6.47e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(16, 3) (N=217)]",
+      "ok": true,
+      "detail": "error=1.23e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(16, 3) (N=217)]",
+      "ok": true,
+      "detail": "error=1.60e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(16, 3) (N=217)]",
+      "ok": true,
+      "detail": "error=2.00e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(16, 3) (N=217)]",
+      "ok": true,
+      "detail": "error=3.84e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(16, 3) (N=217)]",
+      "ok": true,
+      "detail": "error=2.63e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(16, 3) (N=217)]",
+      "ok": true,
+      "detail": "error=4.67e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(16, 3) (N=217)]",
+      "ok": true,
+      "detail": "error=1.02e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(16, 3) (N=217)]",
+      "ok": true,
+      "detail": "error=8.67e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(16, 3) (N=217)]",
+      "ok": true,
+      "detail": "error=1.24e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(16, 3) (N=217)]",
+      "ok": true,
+      "detail": "error=1.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(16, 3) (N=217)]",
+      "ok": true,
+      "detail": "error=1.18e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(10, 9) (N=91)]",
+      "ok": true,
+      "detail": "error=1.15e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(10, 9) (N=91)]",
+      "ok": true,
+      "detail": "error=8.88e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(10, 9) (N=91)]",
+      "ok": true,
+      "detail": "error=5.01e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(10, 9) (N=91)]",
+      "ok": true,
+      "detail": "error=8.08e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(10, 9) (N=91)]",
+      "ok": true,
+      "detail": "error=4.12e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(10, 9) (N=91)]",
+      "ok": true,
+      "detail": "error=3.77e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(10, 9) (N=91)]",
+      "ok": true,
+      "detail": "error=3.73e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(10, 9) (N=91)]",
+      "ok": true,
+      "detail": "error=1.24e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(10, 9) (N=91)]",
+      "ok": true,
+      "detail": "error=1.34e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(10, 9) (N=91)]",
+      "ok": true,
+      "detail": "error=1.74e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(10, 9) (N=91)]",
+      "ok": true,
+      "detail": "error=2.03e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(10, 9) (N=91)]",
+      "ok": true,
+      "detail": "error=1.58e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(-5, 6) (N=91)]",
+      "ok": true,
+      "detail": "error=6.89e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(-5, 6) (N=91)]",
+      "ok": true,
+      "detail": "error=7.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(-5, 6) (N=91)]",
+      "ok": true,
+      "detail": "error=4.45e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(-5, 6) (N=91)]",
+      "ok": true,
+      "detail": "error=1.26e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(-5, 6) (N=91)]",
+      "ok": true,
+      "detail": "error=1.13e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(-5, 6) (N=91)]",
+      "ok": true,
+      "detail": "error=5.55e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(-5, 6) (N=91)]",
+      "ok": true,
+      "detail": "error=2.31e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(-5, 6) (N=91)]",
+      "ok": true,
+      "detail": "error=1.90e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(-5, 6) (N=91)]",
+      "ok": true,
+      "detail": "error=1.92e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(-5, 6) (N=91)]",
+      "ok": true,
+      "detail": "error=1.24e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(-5, 6) (N=91)]",
+      "ok": true,
+      "detail": "error=1.84e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(-5, 6) (N=91)]",
+      "ok": true,
+      "detail": "error=5.58e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(4, -9) (N=133)]",
+      "ok": true,
+      "detail": "error=6.66e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(4, -9) (N=133)]",
+      "ok": true,
+      "detail": "error=1.51e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(4, -9) (N=133)]",
+      "ok": true,
+      "detail": "error=1.02e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(4, -9) (N=133)]",
+      "ok": true,
+      "detail": "error=2.12e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(4, -9) (N=133)]",
+      "ok": true,
+      "detail": "error=1.35e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(4, -9) (N=133)]",
+      "ok": true,
+      "detail": "error=2.81e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(4, -9) (N=133)]",
+      "ok": true,
+      "detail": "error=3.25e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(4, -9) (N=133)]",
+      "ok": true,
+      "detail": "error=1.91e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(4, -9) (N=133)]",
+      "ok": true,
+      "detail": "error=1.92e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(4, -9) (N=133)]",
+      "ok": true,
+      "detail": "error=2.27e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(4, -9) (N=133)]",
+      "ok": true,
+      "detail": "error=1.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(4, -9) (N=133)]",
+      "ok": true,
+      "detail": "error=8.41e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(-11, -12) (N=133)]",
+      "ok": true,
+      "detail": "error=5.66e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(-11, -12) (N=133)]",
+      "ok": true,
+      "detail": "error=1.62e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(-11, -12) (N=133)]",
+      "ok": true,
+      "detail": "error=8.89e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(-11, -12) (N=133)]",
+      "ok": true,
+      "detail": "error=2.24e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(-11, -12) (N=133)]",
+      "ok": true,
+      "detail": "error=5.55e-17"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(-11, -12) (N=133)]",
+      "ok": true,
+      "detail": "error=4.70e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(-11, -12) (N=133)]",
+      "ok": true,
+      "detail": "error=7.07e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(-11, -12) (N=133)]",
+      "ok": true,
+      "detail": "error=2.96e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(-11, -12) (N=133)]",
+      "ok": true,
+      "detail": "error=3.00e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(-11, -12) (N=133)]",
+      "ok": true,
+      "detail": "error=2.35e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(-11, -12) (N=133)]",
+      "ok": true,
+      "detail": "error=1.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(-11, -12) (N=133)]",
+      "ok": true,
+      "detail": "error=9.03e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(13, -3) (N=217)]",
+      "ok": true,
+      "detail": "error=8.33e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(13, -3) (N=217)]",
+      "ok": true,
+      "detail": "error=1.31e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(13, -3) (N=217)]",
+      "ok": true,
+      "detail": "error=3.71e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(13, -3) (N=217)]",
+      "ok": true,
+      "detail": "error=2.00e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(13, -3) (N=217)]",
+      "ok": true,
+      "detail": "error=1.09e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(13, -3) (N=217)]",
+      "ok": true,
+      "detail": "error=2.68e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(13, -3) (N=217)]",
+      "ok": true,
+      "detail": "error=5.22e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(13, -3) (N=217)]",
+      "ok": true,
+      "detail": "error=2.65e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(13, -3) (N=217)]",
+      "ok": true,
+      "detail": "error=2.59e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(13, -3) (N=217)]",
+      "ok": true,
+      "detail": "error=3.11e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(13, -3) (N=217)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(13, -3) (N=217)]",
+      "ok": true,
+      "detail": "error=1.03e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(-17, -9) (N=217)]",
+      "ok": true,
+      "detail": "error=1.30e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(-17, -9) (N=217)]",
+      "ok": true,
+      "detail": "error=1.69e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(-17, -9) (N=217)]",
+      "ok": true,
+      "detail": "error=8.93e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(-17, -9) (N=217)]",
+      "ok": true,
+      "detail": "error=1.67e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(-17, -9) (N=217)]",
+      "ok": true,
+      "detail": "error=3.58e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(-17, -9) (N=217)]",
+      "ok": true,
+      "detail": "error=2.25e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(-17, -9) (N=217)]",
+      "ok": true,
+      "detail": "error=5.20e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(-17, -9) (N=217)]",
+      "ok": true,
+      "detail": "error=1.32e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(-17, -9) (N=217)]",
+      "ok": true,
+      "detail": "error=1.34e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(-17, -9) (N=217)]",
+      "ok": true,
+      "detail": "error=2.24e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(-17, -9) (N=217)]",
+      "ok": true,
+      "detail": "error=1.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(-17, -9) (N=217)]",
+      "ok": true,
+      "detail": "error=1.85e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(-14, 3) (N=247)]",
+      "ok": true,
+      "detail": "error=7.55e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(-14, 3) (N=247)]",
+      "ok": true,
+      "detail": "error=1.58e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(-14, 3) (N=247)]",
+      "ok": true,
+      "detail": "error=5.81e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(-14, 3) (N=247)]",
+      "ok": true,
+      "detail": "error=3.34e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(-14, 3) (N=247)]",
+      "ok": true,
+      "detail": "error=1.29e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(-14, 3) (N=247)]",
+      "ok": true,
+      "detail": "error=2.35e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(-14, 3) (N=247)]",
+      "ok": true,
+      "detail": "error=6.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(-14, 3) (N=247)]",
+      "ok": true,
+      "detail": "error=2.20e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(-14, 3) (N=247)]",
+      "ok": true,
+      "detail": "error=2.02e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(-14, 3) (N=247)]",
+      "ok": true,
+      "detail": "error=1.94e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(-14, 3) (N=247)]",
+      "ok": true,
+      "detail": "error=3.06e-17"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(-14, 3) (N=247)]",
+      "ok": true,
+      "detail": "error=5.29e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(7, 18) (N=247)]",
+      "ok": true,
+      "detail": "error=1.37e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(7, 18) (N=247)]",
+      "ok": true,
+      "detail": "error=1.12e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(7, 18) (N=247)]",
+      "ok": true,
+      "detail": "error=2.26e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(7, 18) (N=247)]",
+      "ok": true,
+      "detail": "error=5.55e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(7, 18) (N=247)]",
+      "ok": true,
+      "detail": "error=3.68e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(7, 18) (N=247)]",
+      "ok": true,
+      "detail": "error=8.97e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(7, 18) (N=247)]",
+      "ok": true,
+      "detail": "error=6.26e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(7, 18) (N=247)]",
+      "ok": true,
+      "detail": "error=1.25e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(7, 18) (N=247)]",
+      "ok": true,
+      "detail": "error=1.44e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(7, 18) (N=247)]",
+      "ok": true,
+      "detail": "error=1.23e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(7, 18) (N=247)]",
+      "ok": true,
+      "detail": "error=1.84e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(7, 18) (N=247)]",
+      "ok": true,
+      "detail": "error=1.68e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(-23, -9) (N=403)]",
+      "ok": true,
+      "detail": "error=4.97e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(-23, -9) (N=403)]",
+      "ok": true,
+      "detail": "error=1.67e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(-23, -9) (N=403)]",
+      "ok": true,
+      "detail": "error=6.53e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(-23, -9) (N=403)]",
+      "ok": true,
+      "detail": "error=2.62e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(-23, -9) (N=403)]",
+      "ok": true,
+      "detail": "error=2.16e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(-23, -9) (N=403)]",
+      "ok": true,
+      "detail": "error=4.00e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(-23, -9) (N=403)]",
+      "ok": true,
+      "detail": "error=7.36e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(-23, -9) (N=403)]",
+      "ok": true,
+      "detail": "error=1.18e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(-23, -9) (N=403)]",
+      "ok": true,
+      "detail": "error=1.27e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(-23, -9) (N=403)]",
+      "ok": true,
+      "detail": "error=1.44e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(-23, -9) (N=403)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(-23, -9) (N=403)]",
+      "ok": true,
+      "detail": "error=6.13e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(19, 21) (N=403)]",
+      "ok": true,
+      "detail": "error=3.51e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(19, 21) (N=403)]",
+      "ok": true,
+      "detail": "error=1.97e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(19, 21) (N=403)]",
+      "ok": true,
+      "detail": "error=6.53e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(19, 21) (N=403)]",
+      "ok": true,
+      "detail": "error=1.32e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(19, 21) (N=403)]",
+      "ok": true,
+      "detail": "error=1.04e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(19, 21) (N=403)]",
+      "ok": true,
+      "detail": "error=4.18e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(19, 21) (N=403)]",
+      "ok": true,
+      "detail": "error=6.47e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(19, 21) (N=403)]",
+      "ok": true,
+      "detail": "error=8.35e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(19, 21) (N=403)]",
+      "ok": true,
+      "detail": "error=8.47e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(19, 21) (N=403)]",
+      "ok": true,
+      "detail": "error=1.08e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(19, 21) (N=403)]",
+      "ok": true,
+      "detail": "error=2.48e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(19, 21) (N=403)]",
+      "ok": true,
+      "detail": "error=7.57e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(-11, -18) (N=247)]",
+      "ok": true,
+      "detail": "error=2.48e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(-11, -18) (N=247)]",
+      "ok": true,
+      "detail": "error=1.47e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(-11, -18) (N=247)]",
+      "ok": true,
+      "detail": "error=7.44e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(-11, -18) (N=247)]",
+      "ok": true,
+      "detail": "error=1.37e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(-11, -18) (N=247)]",
+      "ok": true,
+      "detail": "error=9.69e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(-11, -18) (N=247)]",
+      "ok": true,
+      "detail": "error=3.81e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(-11, -18) (N=247)]",
+      "ok": true,
+      "detail": "error=6.68e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(-11, -18) (N=247)]",
+      "ok": true,
+      "detail": "error=1.14e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(-11, -18) (N=247)]",
+      "ok": true,
+      "detail": "error=1.17e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(-11, -18) (N=247)]",
+      "ok": true,
+      "detail": "error=7.22e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(-11, -18) (N=247)]",
+      "ok": true,
+      "detail": "error=6.12e-17"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(-11, -18) (N=247)]",
+      "ok": true,
+      "detail": "error=7.81e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(-17, -3) (N=247)]",
+      "ok": true,
+      "detail": "error=4.48e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(-17, -3) (N=247)]",
+      "ok": true,
+      "detail": "error=1.63e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(-17, -3) (N=247)]",
+      "ok": true,
+      "detail": "error=5.85e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(-17, -3) (N=247)]",
+      "ok": true,
+      "detail": "error=1.78e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(-17, -3) (N=247)]",
+      "ok": true,
+      "detail": "error=2.59e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(-17, -3) (N=247)]",
+      "ok": true,
+      "detail": "error=2.57e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(-17, -3) (N=247)]",
+      "ok": true,
+      "detail": "error=5.56e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(-17, -3) (N=247)]",
+      "ok": true,
+      "detail": "error=8.67e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(-17, -3) (N=247)]",
+      "ok": true,
+      "detail": "error=8.47e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(-17, -3) (N=247)]",
+      "ok": true,
+      "detail": "error=1.16e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(-17, -3) (N=247)]",
+      "ok": true,
+      "detail": "error=2.48e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(-17, -3) (N=247)]",
+      "ok": true,
+      "detail": "error=9.72e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(-2, -21) (N=403)]",
+      "ok": true,
+      "detail": "error=4.44e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(-2, -21) (N=403)]",
+      "ok": true,
+      "detail": "error=6.50e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(-2, -21) (N=403)]",
+      "ok": true,
+      "detail": "error=1.14e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(-2, -21) (N=403)]",
+      "ok": true,
+      "detail": "error=1.14e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(-2, -21) (N=403)]",
+      "ok": true,
+      "detail": "error=1.34e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(-2, -21) (N=403)]",
+      "ok": true,
+      "detail": "error=1.67e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(-2, -21) (N=403)]",
+      "ok": true,
+      "detail": "error=7.09e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(-2, -21) (N=403)]",
+      "ok": true,
+      "detail": "error=1.00e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(-2, -21) (N=403)]",
+      "ok": true,
+      "detail": "error=1.01e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(-2, -21) (N=403)]",
+      "ok": true,
+      "detail": "error=1.16e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(-2, -21) (N=403)]",
+      "ok": true,
+      "detail": "error=3.06e-17"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(-2, -21) (N=403)]",
+      "ok": true,
+      "detail": "error=4.69e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(-14, 9) (N=403)]",
+      "ok": true,
+      "detail": "error=4.58e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(-14, 9) (N=403)]",
+      "ok": true,
+      "detail": "error=1.16e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(-14, 9) (N=403)]",
+      "ok": true,
+      "detail": "error=5.62e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(-14, 9) (N=403)]",
+      "ok": true,
+      "detail": "error=1.78e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(-14, 9) (N=403)]",
+      "ok": true,
+      "detail": "error=3.34e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(-14, 9) (N=403)]",
+      "ok": true,
+      "detail": "error=1.61e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(-14, 9) (N=403)]",
+      "ok": true,
+      "detail": "error=7.36e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(-14, 9) (N=403)]",
+      "ok": true,
+      "detail": "error=1.10e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(-14, 9) (N=403)]",
+      "ok": true,
+      "detail": "error=1.01e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(-14, 9) (N=403)]",
+      "ok": true,
+      "detail": "error=8.67e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(-14, 9) (N=403)]",
+      "ok": true,
+      "detail": "error=2.03e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(-14, 9) (N=403)]",
+      "ok": true,
+      "detail": "error=1.27e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(7, 27) (N=589)]",
+      "ok": true,
+      "detail": "error=6.76e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(7, 27) (N=589)]",
+      "ok": true,
+      "detail": "error=1.11e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(7, 27) (N=589)]",
+      "ok": true,
+      "detail": "error=8.60e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(7, 27) (N=589)]",
+      "ok": true,
+      "detail": "error=5.55e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(7, 27) (N=589)]",
+      "ok": true,
+      "detail": "error=2.82e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(7, 27) (N=589)]",
+      "ok": true,
+      "detail": "error=1.29e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(7, 27) (N=589)]",
+      "ok": true,
+      "detail": "error=9.42e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(7, 27) (N=589)]",
+      "ok": true,
+      "detail": "error=2.22e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(7, 27) (N=589)]",
+      "ok": true,
+      "detail": "error=2.48e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(7, 27) (N=589)]",
+      "ok": true,
+      "detail": "error=9.62e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(7, 27) (N=589)]",
+      "ok": true,
+      "detail": "error=1.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(7, 27) (N=589)]",
+      "ok": true,
+      "detail": "error=2.25e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(13, -15) (N=589)]",
+      "ok": true,
+      "detail": "error=4.74e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(13, -15) (N=589)]",
+      "ok": true,
+      "detail": "error=3.49e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(13, -15) (N=589)]",
+      "ok": true,
+      "detail": "error=8.82e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(13, -15) (N=589)]",
+      "ok": true,
+      "detail": "error=4.00e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(13, -15) (N=589)]",
+      "ok": true,
+      "detail": "error=2.59e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(13, -15) (N=589)]",
+      "ok": true,
+      "detail": "error=1.12e-14"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(13, -15) (N=589)]",
+      "ok": true,
+      "detail": "error=9.27e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(13, -15) (N=589)]",
+      "ok": true,
+      "detail": "error=4.17e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(13, -15) (N=589)]",
+      "ok": true,
+      "detail": "error=4.25e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(13, -15) (N=589)]",
+      "ok": true,
+      "detail": "error=4.38e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(13, -15) (N=589)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(13, -15) (N=589)]",
+      "ok": true,
+      "detail": "error=2.69e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(28, 15) (N=589)]",
+      "ok": true,
+      "detail": "error=7.77e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(28, 15) (N=589)]",
+      "ok": true,
+      "detail": "error=1.86e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(28, 15) (N=589)]",
+      "ok": true,
+      "detail": "error=7.15e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(28, 15) (N=589)]",
+      "ok": true,
+      "detail": "error=2.19e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(28, 15) (N=589)]",
+      "ok": true,
+      "detail": "error=1.64e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(28, 15) (N=589)]",
+      "ok": true,
+      "detail": "error=3.70e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(28, 15) (N=589)]",
+      "ok": true,
+      "detail": "error=8.76e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(28, 15) (N=589)]",
+      "ok": true,
+      "detail": "error=5.55e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(28, 15) (N=589)]",
+      "ok": true,
+      "detail": "error=5.66e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(28, 15) (N=589)]",
+      "ok": true,
+      "detail": "error=5.21e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(28, 15) (N=589)]",
+      "ok": true,
+      "detail": "error=1.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(28, 15) (N=589)]",
+      "ok": true,
+      "detail": "error=1.21e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(-20, -27) (N=589)]",
+      "ok": true,
+      "detail": "error=7.33e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(-20, -27) (N=589)]",
+      "ok": true,
+      "detail": "error=2.22e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(-20, -27) (N=589)]",
+      "ok": true,
+      "detail": "error=1.22e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(-20, -27) (N=589)]",
+      "ok": true,
+      "detail": "error=2.04e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(-20, -27) (N=589)]",
+      "ok": true,
+      "detail": "error=4.65e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(-20, -27) (N=589)]",
+      "ok": true,
+      "detail": "error=1.31e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(-20, -27) (N=589)]",
+      "ok": true,
+      "detail": "error=8.90e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(-20, -27) (N=589)]",
+      "ok": true,
+      "detail": "error=5.66e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(-20, -27) (N=589)]",
+      "ok": true,
+      "detail": "error=7.02e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(-20, -27) (N=589)]",
+      "ok": true,
+      "detail": "error=5.98e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(-20, -27) (N=589)]",
+      "ok": true,
+      "detail": "error=1.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(-20, -27) (N=589)]",
+      "ok": true,
+      "detail": "error=5.42e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(7, 0) (N=49)]",
+      "ok": true,
+      "detail": "error=9.38e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(7, 0) (N=49)]",
+      "ok": true,
+      "detail": "error=9.37e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(7, 0) (N=49)]",
+      "ok": true,
+      "detail": "error=1.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(7, 0) (N=49)]",
+      "ok": true,
+      "detail": "error=1.20e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(7, 0) (N=49)]",
+      "ok": true,
+      "detail": "error=3.84e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(7, 0) (N=49)]",
+      "ok": true,
+      "detail": "error=6.73e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(7, 0) (N=49)]",
+      "ok": true,
+      "detail": "error=1.10e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(7, 0) (N=49)]",
+      "ok": true,
+      "detail": "error=8.95e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(7, 0) (N=49)]",
+      "ok": true,
+      "detail": "error=8.95e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(7, 0) (N=49)]",
+      "ok": true,
+      "detail": "error=8.68e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(7, 0) (N=49)]",
+      "ok": true,
+      "detail": "error=1.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(7, 0) (N=49)]",
+      "ok": true,
+      "detail": "error=1.59e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(13, 0) (N=169)]",
+      "ok": true,
+      "detail": "error=1.11e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(13, 0) (N=169)]",
+      "ok": true,
+      "detail": "error=7.27e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(13, 0) (N=169)]",
+      "ok": true,
+      "detail": "error=9.03e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(13, 0) (N=169)]",
+      "ok": true,
+      "detail": "error=1.71e-17"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(13, 0) (N=169)]",
+      "ok": true,
+      "detail": "error=2.01e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(13, 0) (N=169)]",
+      "ok": true,
+      "detail": "error=1.75e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(13, 0) (N=169)]",
+      "ok": true,
+      "detail": "error=7.63e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(13, 0) (N=169)]",
+      "ok": true,
+      "detail": "error=6.86e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(13, 0) (N=169)]",
+      "ok": true,
+      "detail": "error=6.86e-16"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(13, 0) (N=169)]",
+      "ok": true,
+      "detail": "error=1.08e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(13, 0) (N=169)]",
+      "ok": true,
+      "detail": "error=1.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(13, 0) (N=169)]",
+      "ok": true,
+      "detail": "error=2.27e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(19, 0) (N=361)]",
+      "ok": true,
+      "detail": "error=9.78e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(19, 0) (N=361)]",
+      "ok": true,
+      "detail": "error=1.58e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(19, 0) (N=361)]",
+      "ok": true,
+      "detail": "error=1.12e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(19, 0) (N=361)]",
+      "ok": true,
+      "detail": "error=2.44e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(19, 0) (N=361)]",
+      "ok": true,
+      "detail": "error=3.24e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(19, 0) (N=361)]",
+      "ok": true,
+      "detail": "error=2.54e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(19, 0) (N=361)]",
+      "ok": true,
+      "detail": "error=1.25e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(19, 0) (N=361)]",
+      "ok": true,
+      "detail": "error=1.22e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(19, 0) (N=361)]",
+      "ok": true,
+      "detail": "error=1.22e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(19, 0) (N=361)]",
+      "ok": true,
+      "detail": "error=1.29e-15"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(19, 0) (N=361)]",
+      "ok": true,
+      "detail": "error=1.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(19, 0) (N=361)]",
+      "ok": true,
+      "detail": "error=1.47e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_-1=chi(-1)^1 [n=(31, 0) (N=961)]",
+      "ok": true,
+      "detail": "error=1.66e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2*gamma_-2=chi(-1)^2 [n=(31, 0) (N=961)]",
+      "ok": true,
+      "detail": "error=5.66e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_3*gamma_-3=chi(-1)^3 [n=(31, 0) (N=961)]",
+      "ok": true,
+      "detail": "error=4.93e-16"
+    },
+    {
+      "group": "A",
+      "name": "gamma_4*gamma_-4=chi(-1)^4 [n=(31, 0) (N=961)]",
+      "ok": true,
+      "detail": "error=3.52e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_5*gamma_-5=chi(-1)^5 [n=(31, 0) (N=961)]",
+      "ok": true,
+      "detail": "error=4.42e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_2^3 = mu*alpha [n=(31, 0) (N=961)]",
+      "ok": true,
+      "detail": "error=4.32e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_0 = mu/sqrt(N) [n=(31, 0) (N=961)]",
+      "ok": true,
+      "detail": "error=1.39e-15"
+    },
+    {
+      "group": "A",
+      "name": "gamma_1*gamma_2 = mu*alpha*G [n=(31, 0) (N=961)]",
+      "ok": true,
+      "detail": "error=1.14e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert1: conj(alpha)*gamma_2*gamma_1 = mu*G [n=(31, 0) (N=961)]",
+      "ok": true,
+      "detail": "error=1.14e-15"
+    },
+    {
+      "group": "A",
+      "name": "convert2: mu*gamma_-1 = chi(-1)*G^-1*conj(alpha)*gamma_2 [n=(31, 0) (N=961)]",
+      "ok": true,
+      "detail": "error=3.82e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad closed = direct 1/2 sum y mod 2O [n=(31, 0) (N=961)]",
+      "ok": true,
+      "detail": "error=1.11e-16"
+    },
+    {
+      "group": "A",
+      "name": "Gamma_quad(n) = gamma_3(n) [n=(31, 0) (N=961)]",
+      "ok": true,
+      "detail": "error=1.84e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-2, -3), b=(1, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-2, -3), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-2, -3), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=3.41e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-2, -3), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=1.03e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-2, -3), b=(1, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-2, -3), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=4.44e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-2, -3), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=8.75e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-2, -3), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=1.99e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-2, -3), b=(4, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-2, -3), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=4.81e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-2, -3), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=8.08e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-2, -3), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=1.55e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-2, -3), b=(-5, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-2, -3), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=3.37e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-2, -3), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=1.44e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-2, -3), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=1.46e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-2, -3), b=(-2, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-2, -3), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-2, -3), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=4.74e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-2, -3), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=2.12e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-2, -3), b=(-5, -6)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-2, -3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-2, -3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=7.77e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-2, -3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=9.09e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-2, -3), b=(1, 6)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-2, -3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=4.81e-17"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-2, -3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=1.05e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-2, -3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=1.36e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-2, -3), b=(10, 9)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-2, -3), b=(10, 9)]",
+      "ok": true,
+      "detail": "error=4.81e-17"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-2, -3), b=(10, 9)]",
+      "ok": true,
+      "detail": "error=1.88e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-2, -3), b=(10, 9)]",
+      "ok": true,
+      "detail": "error=2.02e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-2, -3), b=(-5, 6)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-2, -3), b=(-5, 6)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-2, -3), b=(-5, 6)]",
+      "ok": true,
+      "detail": "error=6.78e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-2, -3), b=(-5, 6)]",
+      "ok": true,
+      "detail": "error=1.96e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, 3), b=(-2, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, 3), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, 3), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=2.78e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, 3), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=9.82e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, 3), b=(1, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, 3), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=3.37e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, 3), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=8.47e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, 3), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=1.29e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, 3), b=(4, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, 3), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=3.85e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, 3), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=1.76e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, 3), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=2.90e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, 3), b=(-5, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, 3), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, 3), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=8.67e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, 3), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=8.67e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, 3), b=(-2, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, 3), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=4.81e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, 3), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=1.42e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, 3), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=5.12e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, 3), b=(-5, -6)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, 3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, 3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=2.74e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, 3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=1.64e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, 3), b=(1, 6)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, 3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, 3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=1.18e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, 3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=1.81e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, 3), b=(-11, -6)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, 3), b=(-11, -6)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, 3), b=(-11, -6)]",
+      "ok": true,
+      "detail": "error=1.72e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, 3), b=(-11, -6)]",
+      "ok": true,
+      "detail": "error=2.68e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, 3), b=(1, -9)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, 3), b=(1, -9)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, 3), b=(1, -9)]",
+      "ok": true,
+      "detail": "error=1.93e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, 3), b=(1, -9)]",
+      "ok": true,
+      "detail": "error=2.34e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, -3), b=(-2, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, -3), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=3.37e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, -3), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=3.64e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, -3), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=6.68e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, -3), b=(1, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, -3), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=4.44e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, -3), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=1.12e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, -3), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=2.48e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, -3), b=(4, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, -3), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, -3), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=1.84e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, -3), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=1.48e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, -3), b=(-5, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, -3), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=3.85e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, -3), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=1.60e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, -3), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=1.42e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, -3), b=(-2, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, -3), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, -3), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=1.44e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, -3), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=7.95e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, -3), b=(-5, -6)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, -3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=3.85e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, -3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=2.32e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, -3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=2.05e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, -3), b=(1, 6)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, -3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=3.37e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, -3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=9.31e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, -3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=1.89e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, -3), b=(7, 0)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, -3), b=(7, 0)]",
+      "ok": true,
+      "detail": "error=2.42e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, -3), b=(7, 0)]",
+      "ok": true,
+      "detail": "error=1.42e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, -3), b=(7, 0)]",
+      "ok": true,
+      "detail": "error=2.59e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(4, 3), b=(-2, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(4, 3), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=3.85e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(4, 3), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=1.77e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(4, 3), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=2.70e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(4, 3), b=(1, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(4, 3), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=4.81e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(4, 3), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=1.02e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(4, 3), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=1.30e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(4, 3), b=(1, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(4, 3), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(4, 3), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=1.72e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(4, 3), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=2.22e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(4, 3), b=(-5, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(4, 3), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(4, 3), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=7.88e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(4, 3), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=5.80e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(4, 3), b=(-2, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(4, 3), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=4.44e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(4, 3), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=6.75e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(4, 3), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=2.03e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(4, 3), b=(-5, -6)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(4, 3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=4.81e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(4, 3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=4.97e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(4, 3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=1.11e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(4, 3), b=(1, 6)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(4, 3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=4.44e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(4, 3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=4.00e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(4, 3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=2.63e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(4, 3), b=(7, 0)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(4, 3), b=(7, 0)]",
+      "ok": true,
+      "detail": "error=9.13e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(4, 3), b=(7, 0)]",
+      "ok": true,
+      "detail": "error=2.32e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(4, 3), b=(7, 0)]",
+      "ok": true,
+      "detail": "error=2.94e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-5, -3), b=(-2, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-5, -3), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=4.44e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-5, -3), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=1.05e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-5, -3), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=1.12e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-5, -3), b=(1, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-5, -3), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-5, -3), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=1.12e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-5, -3), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=4.00e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-5, -3), b=(1, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-5, -3), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=4.81e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-5, -3), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=1.12e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-5, -3), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=6.75e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-5, -3), b=(4, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-5, -3), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-5, -3), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=1.28e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-5, -3), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=7.85e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-5, -3), b=(-2, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-5, -3), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-5, -3), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=4.50e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-5, -3), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=7.11e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-5, -3), b=(-5, -6)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-5, -3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=3.37e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-5, -3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=1.84e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-5, -3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=1.18e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-5, -3), b=(1, 6)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-5, -3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-5, -3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=1.89e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-5, -3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=3.58e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-2, 3), b=(-2, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-2, 3), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-2, 3), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=3.38e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-2, 3), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=1.49e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-2, 3), b=(1, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-2, 3), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=3.85e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-2, 3), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=2.13e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-2, 3), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=1.19e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-2, 3), b=(1, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-2, 3), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-2, 3), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=1.85e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-2, 3), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=5.55e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-2, 3), b=(4, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-2, 3), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=3.37e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-2, 3), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=1.73e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-2, 3), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=1.18e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-2, 3), b=(-5, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-2, 3), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-2, 3), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=5.09e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-2, 3), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=7.30e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-2, 3), b=(-5, -6)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-2, 3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-2, 3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=1.05e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-2, 3), b=(-5, -6)]",
+      "ok": true,
+      "detail": "error=1.79e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-2, 3), b=(1, 6)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-2, 3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=4.81e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-2, 3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=1.44e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-2, 3), b=(1, 6)]",
+      "ok": true,
+      "detail": "error=1.02e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-5, -6), b=(-2, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-5, -6), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-5, -6), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=3.33e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-5, -6), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=1.20e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-5, -6), b=(1, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-5, -6), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-5, -6), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=2.09e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-5, -6), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=1.41e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-5, -6), b=(1, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-5, -6), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=4.81e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-5, -6), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=1.62e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-5, -6), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=1.62e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-5, -6), b=(4, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-5, -6), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=3.85e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-5, -6), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=1.87e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-5, -6), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=3.29e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-5, -6), b=(-5, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-5, -6), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=4.44e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-5, -6), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=7.55e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-5, -6), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=4.71e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-5, -6), b=(-2, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-5, -6), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-5, -6), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=1.54e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-5, -6), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=2.16e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, 6), b=(-2, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, 6), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=4.81e-17"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, 6), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=3.51e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, 6), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=1.41e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, 6), b=(1, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, 6), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, 6), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=8.97e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, 6), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=1.72e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, 6), b=(1, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, 6), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=4.44e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, 6), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=1.93e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, 6), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=4.58e-16"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, 6), b=(4, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, 6), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=3.37e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, 6), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=8.95e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, 6), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=1.09e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, 6), b=(-5, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, 6), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, 6), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=1.51e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, 6), b=(-5, -3)]",
+      "ok": true,
+      "detail": "error=1.49e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, 6), b=(-2, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, 6), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=3.85e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, 6), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=2.67e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, 6), b=(-2, 3)]",
+      "ok": true,
+      "detail": "error=2.20e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-11, -6), b=(1, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-11, -6), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-11, -6), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=1.07e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-11, -6), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=2.35e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(1, -9), b=(1, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(1, -9), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(1, -9), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=1.56e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(1, -9), b=(1, 3)]",
+      "ok": true,
+      "detail": "error=2.00e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(10, 9), b=(-2, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(10, 9), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=4.81e-17"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(10, 9), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=1.98e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(10, 9), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=1.74e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(-5, 6), b=(-2, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(-5, 6), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=0.00e+00"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(-5, 6), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=1.52e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(-5, 6), b=(-2, -3)]",
+      "ok": true,
+      "detail": "error=2.51e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(7, 0), b=(1, -3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(7, 0), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=9.61e-17"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(7, 0), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=1.73e-15"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(7, 0), b=(1, -3)]",
+      "ok": true,
+      "detail": "error=1.83e-15"
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) is +/-1 [a=(7, 0), b=(4, 3)]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "C",
+      "name": "R(a,b) = Gamma_quad(ab)/(Gamma_quad(a)Gamma_quad(b)) [a=(7, 0), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=8.17e-16"
+    },
+    {
+      "group": "C",
+      "name": "G(ab) = G(a)G(b)R(a,b) [a=(7, 0), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=4.48e-16"
+    },
+    {
+      "group": "C",
+      "name": "a_xi(ab) = a_xi(a)a_xi(b)chi_b(a)^4 (xi=1) [a=(7, 0), b=(4, 3)]",
+      "ok": true,
+      "detail": "error=1.67e-15"
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-2, -3), j=0 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-2, -3), j=1 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-2, -3), j=2 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-2, -3), j=3 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-2, -3), j=4 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-2, -3), j=5 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, 3), j=0 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, 3), j=1 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, 3), j=2 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, 3), j=3 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, 3), j=4 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, 3), j=5 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, -3), j=0 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, -3), j=1 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, -3), j=2 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, -3), j=3 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, -3), j=4 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, -3), j=5 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(4, 3), j=0 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(4, 3), j=1 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(4, 3), j=2 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(4, 3), j=3 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(4, 3), j=4 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(4, 3), j=5 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-5, -3), j=0 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-5, -3), j=1 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-5, -3), j=2 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-5, -3), j=3 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-5, -3), j=4 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-5, -3), j=5 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-2, 3), j=0 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-2, 3), j=1 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-2, 3), j=2 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-2, 3), j=3 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-2, 3), j=4 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-2, 3), j=5 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-5, -6), j=0 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-5, -6), j=1 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-5, -6), j=2 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-5, -6), j=3 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-5, -6), j=4 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(-5, -6), j=5 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, 6), j=0 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, 6), j=1 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, 6), j=2 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, 6), j=3 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, 6), j=4 (all ell)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "D",
+      "name": "local identity p=(1, 6), j=5 (all ell)",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

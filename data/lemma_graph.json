@@ -1,0 +1,3076 @@
+{
+  "metadata": {
+    "lines": 3989,
+    "characters": 169005,
+    "sections": 9,
+    "items": 24,
+    "references": 348,
+    "citations": 99,
+    "has_appendix": true
+  },
+  "sections": [
+    {
+      "key": "sec:intro",
+      "number": "1",
+      "title": "Introduction",
+      "label": "sec:intro",
+      "level": 1,
+      "line": 52,
+      "parent": ""
+    },
+    {
+      "key": "sec:outline",
+      "number": "2",
+      "title": "Outline of the argument",
+      "label": "sec:outline",
+      "level": 1,
+      "line": 206,
+      "parent": ""
+    },
+    {
+      "key": "sec:reduction",
+      "number": "3",
+      "title": "From the mean-square estimate to the zero-free region",
+      "label": "sec:reduction",
+      "level": 1,
+      "line": 660,
+      "parent": ""
+    },
+    {
+      "key": "sec:initialization",
+      "number": "4",
+      "title": "Poisson summation and the dual mean square",
+      "label": "sec:initialization",
+      "level": 1,
+      "line": 773,
+      "parent": ""
+    },
+    {
+      "key": "sec:descent",
+      "number": "5",
+      "title": "\\texorpdfstring{Iteration of the dual mean-square estimate}{Iteration of the dual mean-square estimate}",
+      "label": "sec:descent",
+      "level": 1,
+      "line": 1254,
+      "parent": ""
+    },
+    {
+      "key": "sec:reflection",
+      "number": "6",
+      "title": "Proof of the completed mean-square estimate",
+      "label": "sec:reflection",
+      "level": 1,
+      "line": 1632,
+      "parent": ""
+    },
+    {
+      "key": "sec:transfer-proof",
+      "number": "7",
+      "title": "Proof of the transfer proposition",
+      "label": "sec:transfer-proof",
+      "level": 1,
+      "line": 2217,
+      "parent": ""
+    },
+    {
+      "key": "sec:arithmetic",
+      "number": "A",
+      "title": "Arithmetic identities and theta calculations",
+      "label": "sec:arithmetic",
+      "level": 1,
+      "line": 2687,
+      "parent": ""
+    },
+    {
+      "key": "app:weights",
+      "number": "B",
+      "title": "Separating variables in smooth weights",
+      "label": "app:weights",
+      "level": 1,
+      "line": 3481,
+      "parent": ""
+    }
+  ],
+  "items": [
+    {
+      "key": "thm:main",
+      "label": "thm:main",
+      "kind": "Theorem",
+      "number": "1.1",
+      "title": "",
+      "section": "sec:intro",
+      "line_start": 73,
+      "line_end": 75,
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:ms",
+        "thm:ms",
+        "eq:mobius-saving",
+        "thm:main"
+      ],
+      "refs": [
+        "eq:ms",
+        "thm:ms",
+        "eq:mobius-saving",
+        "thm:main"
+      ],
+      "cites": [
+        "Lan03",
+        "IK04",
+        "Hec20",
+        "Dav00"
+      ],
+      "proved_in_lines": [
+        694
+      ]
+    },
+    {
+      "key": "cor:primes-ap",
+      "label": "cor:primes-ap",
+      "kind": "Corollary",
+      "number": "1.2",
+      "title": "",
+      "section": "sec:intro",
+      "line_start": 84,
+      "line_end": 95,
+      "statement_refs": [],
+      "proof_refs": [],
+      "refs": [],
+      "cites": [],
+      "proved_in_lines": []
+    },
+    {
+      "key": "thm:ms",
+      "label": "thm:ms",
+      "kind": "Proposition",
+      "number": "3.1",
+      "title": "",
+      "section": "sec:reduction",
+      "line_start": 679,
+      "line_end": 689,
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:ms",
+        "thm:ms",
+        "eq:mobius-saving",
+        "thm:main",
+        "eq:initial-scales",
+        "prop:canonical",
+        "eq:auxiliary-target",
+        "prop:poisson-reduction"
+      ],
+      "refs": [
+        "eq:ms",
+        "thm:ms",
+        "eq:mobius-saving",
+        "thm:main",
+        "eq:initial-scales",
+        "prop:canonical",
+        "eq:auxiliary-target",
+        "prop:poisson-reduction"
+      ],
+      "cites": [
+        "Lan03",
+        "IK04",
+        "Hec20",
+        "Dav00"
+      ],
+      "proved_in_lines": [
+        694,
+        1613
+      ]
+    },
+    {
+      "key": "lem:arithmetic",
+      "label": "lem:arithmetic",
+      "kind": "Lemma",
+      "number": "4.1",
+      "title": "",
+      "section": "sec:initialization",
+      "line_start": 823,
+      "line_end": 857,
+      "statement_refs": [
+        "eq:crt-a",
+        "eq:recip",
+        "eq:quotient"
+      ],
+      "proof_refs": [
+        "eq:gj",
+        "eq:crt-a",
+        "eq:recip",
+        "eq:g",
+        "eq:quadratic-gaussian",
+        "eq:quotient",
+        "eq:convert1",
+        "eq:convert2"
+      ],
+      "refs": [
+        "eq:crt-a",
+        "eq:recip",
+        "eq:quotient",
+        "eq:gj",
+        "eq:g",
+        "eq:quadratic-gaussian",
+        "eq:convert1",
+        "eq:convert2"
+      ],
+      "cites": [
+        "IK04"
+      ],
+      "proved_in_lines": [
+        2691
+      ]
+    },
+    {
+      "key": "lem:poisson",
+      "label": "lem:poisson",
+      "kind": "Lemma",
+      "number": "4.2",
+      "title": "",
+      "section": "sec:initialization",
+      "line_start": 875,
+      "line_end": 914,
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:poisson"
+      ],
+      "refs": [
+        "eq:poisson"
+      ],
+      "cites": [
+        "IK04"
+      ],
+      "proved_in_lines": [
+        916
+      ]
+    },
+    {
+      "key": "eq:energy",
+      "label": "eq:energy",
+      "kind": "Definition",
+      "number": "4.3",
+      "title": "",
+      "section": "sec:initialization",
+      "line_start": 938,
+      "line_end": 953,
+      "statement_refs": [],
+      "proof_refs": [],
+      "refs": [],
+      "cites": [],
+      "proved_in_lines": []
+    },
+    {
+      "key": "lem:remove-exclusions",
+      "label": "lem:remove-exclusions",
+      "kind": "Lemma",
+      "number": "4.4",
+      "title": "",
+      "section": "sec:initialization",
+      "line_start": 962,
+      "line_end": 970,
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:crt-a"
+      ],
+      "refs": [
+        "eq:crt-a"
+      ],
+      "cites": [],
+      "proved_in_lines": [
+        971
+      ]
+    },
+    {
+      "key": "prop:poisson-reduction",
+      "label": "prop:poisson-reduction",
+      "kind": "Proposition",
+      "number": "4.5",
+      "title": "",
+      "section": "sec:initialization",
+      "line_start": 1000,
+      "line_end": 1022,
+      "statement_refs": [
+        "thm:ms"
+      ],
+      "proof_refs": [
+        "lem:poisson",
+        "eq:convert2",
+        "eq:quotient",
+        "eq:initial-paired-gauss",
+        "eq:initial-poisson-rows",
+        "eq:expanded-ms",
+        "eq:crt-a",
+        "eq:initial-column-output",
+        "eq:initial-scales",
+        "lem:remove-exclusions",
+        "eq:auxiliary-target",
+        "lem:smooth-mean-square",
+        "eq:ms"
+      ],
+      "refs": [
+        "thm:ms",
+        "lem:poisson",
+        "eq:convert2",
+        "eq:quotient",
+        "eq:initial-paired-gauss",
+        "eq:initial-poisson-rows",
+        "eq:expanded-ms",
+        "eq:crt-a",
+        "eq:initial-column-output",
+        "eq:initial-scales",
+        "lem:remove-exclusions",
+        "eq:auxiliary-target",
+        "lem:smooth-mean-square",
+        "eq:ms"
+      ],
+      "cites": [],
+      "proved_in_lines": [
+        1024
+      ]
+    },
+    {
+      "key": "prop:canonical",
+      "label": "prop:canonical",
+      "kind": "Proposition",
+      "number": "5.1",
+      "title": "",
+      "section": "sec:descent",
+      "line_start": 1261,
+      "line_end": 1277,
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:energy",
+        "lem:cube-reduction",
+        "prop:transfer",
+        "eq:transfer-summary",
+        "eq:transfer-scales",
+        "eq:cube-reduction"
+      ],
+      "refs": [
+        "eq:energy",
+        "lem:cube-reduction",
+        "prop:transfer",
+        "eq:transfer-summary",
+        "eq:transfer-scales",
+        "eq:cube-reduction"
+      ],
+      "cites": [],
+      "proved_in_lines": [
+        1516
+      ]
+    },
+    {
+      "key": "prop:R",
+      "label": "prop:R",
+      "kind": "Proposition",
+      "number": "5.2",
+      "title": "",
+      "section": "sec:descent",
+      "line_start": 1317,
+      "line_end": 1333,
+      "statement_refs": [
+        "eq:completed-twist"
+      ],
+      "proof_refs": [
+        "lem:squarefree-completed",
+        "eq:R"
+      ],
+      "refs": [
+        "eq:completed-twist",
+        "lem:squarefree-completed",
+        "eq:R"
+      ],
+      "cites": [],
+      "proved_in_lines": [
+        2189
+      ]
+    },
+    {
+      "key": "lem:cube-reduction",
+      "label": "lem:cube-reduction",
+      "kind": "Lemma",
+      "number": "5.3",
+      "title": "",
+      "section": "sec:descent",
+      "line_start": 1341,
+      "line_end": 1356,
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:T",
+        "eq:cube-inverse",
+        "prop:R",
+        "eq:cube-reduction"
+      ],
+      "refs": [
+        "eq:T",
+        "eq:cube-inverse",
+        "prop:R",
+        "eq:cube-reduction"
+      ],
+      "cites": [
+        "IK04",
+        "DR"
+      ],
+      "proved_in_lines": [
+        1358
+      ]
+    },
+    {
+      "key": "prop:transfer",
+      "label": "prop:transfer",
+      "kind": "Proposition",
+      "number": "5.4",
+      "title": "",
+      "section": "sec:descent",
+      "line_start": 1487,
+      "line_end": 1509,
+      "statement_refs": [
+        "eq:energy"
+      ],
+      "proof_refs": [
+        "lem:second-transfer",
+        "lem:first-transfer",
+        "eq:transfer-summary"
+      ],
+      "refs": [
+        "eq:energy",
+        "lem:second-transfer",
+        "lem:first-transfer",
+        "eq:transfer-summary"
+      ],
+      "cites": [],
+      "proved_in_lines": [
+        2672
+      ]
+    },
+    {
+      "key": "lem:theta-realization",
+      "label": "lem:theta-realization",
+      "kind": "Lemma",
+      "number": "6.1",
+      "title": "",
+      "section": "sec:reflection",
+      "line_start": 1686,
+      "line_end": 1699,
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:intro-theta-coefficients",
+        "eq:T",
+        "eq:T-theta",
+        "eq:theta-twist-translates"
+      ],
+      "refs": [
+        "eq:intro-theta-coefficients",
+        "eq:T",
+        "eq:T-theta",
+        "eq:theta-twist-translates"
+      ],
+      "cites": [],
+      "proved_in_lines": [
+        1700
+      ]
+    },
+    {
+      "key": "lem:reflection",
+      "label": "lem:reflection",
+      "kind": "Proposition",
+      "number": "6.2",
+      "title": "",
+      "section": "sec:reflection",
+      "line_start": 1805,
+      "line_end": 1821,
+      "statement_refs": [
+        "eq:T"
+      ],
+      "proof_refs": [
+        "eq:twisted-theta-definition",
+        "eq:theta-twist-translates",
+        "eq:theta-local-fourier",
+        "eq:intro-gauss-sum",
+        "eq:ray-fourier",
+        "eq:theta-factorized-shifts",
+        "eq:cusp-coefficient-definition",
+        "eq:theta-cusp-representatives",
+        "eq:theta-support",
+        "eq:theta-coefficient-bound",
+        "lem:theta-bounds",
+        "eq:theta-local-factors",
+        "eq:ray-multiplier",
+        "eq:ray-local-transform",
+        "eq:ray-additive-crt",
+        "eq:reflection",
+        "eq:residual-quadratic-factor",
+        "eq:theta-weight",
+        "eq:T",
+        "eq:T-theta",
+        "eq:intro-theta-coefficients",
+        "eq:bessel-mellin",
+        "eq:ray-mellin",
+        "eq:theta-cusp-coordinates",
+        "eq:general-twisted-theta-definition",
+        "eq:theta-cusp-automorphy",
+        "eq:dual-cusp-mellin-series",
+        "eq:theta-mellin-functional-equation",
+        "eq:theta-mellin-inversion",
+        "lem:reflection-uniformity",
+        "eq:ray-kernel",
+        "eq:theta-weight-decay",
+        "lem:reflection"
+      ],
+      "refs": [
+        "eq:T",
+        "eq:twisted-theta-definition",
+        "eq:theta-twist-translates",
+        "eq:theta-local-fourier",
+        "eq:intro-gauss-sum",
+        "eq:ray-fourier",
+        "eq:theta-factorized-shifts",
+        "eq:cusp-coefficient-definition",
+        "eq:theta-cusp-representatives",
+        "eq:theta-support",
+        "eq:theta-coefficient-bound",
+        "lem:theta-bounds",
+        "eq:theta-local-factors",
+        "eq:ray-multiplier",
+        "eq:ray-local-transform",
+        "eq:ray-additive-crt",
+        "eq:reflection",
+        "eq:residual-quadratic-factor",
+        "eq:theta-weight",
+        "eq:T-theta",
+        "eq:intro-theta-coefficients",
+        "eq:bessel-mellin",
+        "eq:ray-mellin",
+        "eq:theta-cusp-coordinates",
+        "eq:general-twisted-theta-definition",
+        "eq:theta-cusp-automorphy",
+        "eq:dual-cusp-mellin-series",
+        "eq:theta-mellin-functional-equation",
+        "eq:theta-mellin-inversion",
+        "lem:reflection-uniformity",
+        "eq:ray-kernel",
+        "eq:theta-weight-decay",
+        "lem:reflection"
+      ],
+      "cites": [
+        "DR",
+        "Pat77",
+        "DLMF",
+        "IK04"
+      ],
+      "proved_in_lines": [
+        2904
+      ]
+    },
+    {
+      "key": "lem:reflection-uniformity",
+      "label": "lem:reflection-uniformity",
+      "kind": "Lemma",
+      "number": "6.3",
+      "title": "Uniformity in the twist",
+      "section": "sec:reflection",
+      "line_start": 1847,
+      "line_end": 1855,
+      "statement_refs": [
+        "lem:reflection"
+      ],
+      "proof_refs": [
+        "eq:twisted-theta-definition",
+        "eq:theta-twist-translates",
+        "eq:theta-local-fourier",
+        "eq:intro-gauss-sum",
+        "eq:ray-fourier",
+        "eq:theta-factorized-shifts",
+        "eq:cusp-coefficient-definition",
+        "eq:theta-cusp-representatives",
+        "eq:theta-support",
+        "eq:theta-coefficient-bound",
+        "lem:theta-bounds",
+        "eq:theta-local-factors",
+        "eq:ray-multiplier",
+        "eq:ray-local-transform",
+        "eq:ray-additive-crt",
+        "eq:reflection",
+        "eq:residual-quadratic-factor",
+        "eq:theta-weight",
+        "eq:T",
+        "eq:T-theta",
+        "eq:intro-theta-coefficients",
+        "eq:bessel-mellin",
+        "eq:ray-mellin",
+        "eq:theta-cusp-coordinates",
+        "eq:general-twisted-theta-definition",
+        "eq:theta-cusp-automorphy",
+        "eq:dual-cusp-mellin-series",
+        "eq:theta-mellin-functional-equation",
+        "eq:theta-mellin-inversion",
+        "lem:reflection-uniformity",
+        "eq:ray-kernel",
+        "eq:theta-weight-decay",
+        "lem:reflection"
+      ],
+      "refs": [
+        "lem:reflection",
+        "eq:twisted-theta-definition",
+        "eq:theta-twist-translates",
+        "eq:theta-local-fourier",
+        "eq:intro-gauss-sum",
+        "eq:ray-fourier",
+        "eq:theta-factorized-shifts",
+        "eq:cusp-coefficient-definition",
+        "eq:theta-cusp-representatives",
+        "eq:theta-support",
+        "eq:theta-coefficient-bound",
+        "lem:theta-bounds",
+        "eq:theta-local-factors",
+        "eq:ray-multiplier",
+        "eq:ray-local-transform",
+        "eq:ray-additive-crt",
+        "eq:reflection",
+        "eq:residual-quadratic-factor",
+        "eq:theta-weight",
+        "eq:T",
+        "eq:T-theta",
+        "eq:intro-theta-coefficients",
+        "eq:bessel-mellin",
+        "eq:ray-mellin",
+        "eq:theta-cusp-coordinates",
+        "eq:general-twisted-theta-definition",
+        "eq:theta-cusp-automorphy",
+        "eq:dual-cusp-mellin-series",
+        "eq:theta-mellin-functional-equation",
+        "eq:theta-mellin-inversion",
+        "lem:reflection-uniformity",
+        "eq:ray-kernel",
+        "eq:theta-weight-decay"
+      ],
+      "cites": [
+        "DR",
+        "Pat77",
+        "DLMF",
+        "IK04"
+      ],
+      "proved_in_lines": [
+        2904
+      ]
+    },
+    {
+      "key": "lem:theta-bounds",
+      "label": "lem:theta-bounds",
+      "kind": "Lemma",
+      "number": "6.4",
+      "title": "",
+      "section": "sec:reflection",
+      "line_start": 1859,
+      "line_end": 1877,
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:twisted-theta-definition",
+        "eq:theta-twist-translates",
+        "eq:theta-local-fourier",
+        "eq:intro-gauss-sum",
+        "eq:ray-fourier",
+        "eq:theta-factorized-shifts",
+        "eq:cusp-coefficient-definition",
+        "eq:theta-cusp-representatives",
+        "eq:theta-support",
+        "eq:theta-coefficient-bound",
+        "lem:theta-bounds",
+        "eq:theta-local-factors",
+        "eq:ray-multiplier",
+        "eq:ray-local-transform",
+        "eq:ray-additive-crt",
+        "eq:reflection",
+        "eq:residual-quadratic-factor",
+        "eq:theta-weight",
+        "eq:T",
+        "eq:T-theta",
+        "eq:intro-theta-coefficients",
+        "eq:bessel-mellin",
+        "eq:ray-mellin",
+        "eq:theta-cusp-coordinates",
+        "eq:general-twisted-theta-definition",
+        "eq:theta-cusp-automorphy",
+        "eq:dual-cusp-mellin-series",
+        "eq:theta-mellin-functional-equation",
+        "eq:theta-mellin-inversion",
+        "lem:reflection-uniformity",
+        "eq:ray-kernel",
+        "eq:theta-weight-decay",
+        "lem:reflection"
+      ],
+      "refs": [
+        "eq:twisted-theta-definition",
+        "eq:theta-twist-translates",
+        "eq:theta-local-fourier",
+        "eq:intro-gauss-sum",
+        "eq:ray-fourier",
+        "eq:theta-factorized-shifts",
+        "eq:cusp-coefficient-definition",
+        "eq:theta-cusp-representatives",
+        "eq:theta-support",
+        "eq:theta-coefficient-bound",
+        "lem:theta-bounds",
+        "eq:theta-local-factors",
+        "eq:ray-multiplier",
+        "eq:ray-local-transform",
+        "eq:ray-additive-crt",
+        "eq:reflection",
+        "eq:residual-quadratic-factor",
+        "eq:theta-weight",
+        "eq:T",
+        "eq:T-theta",
+        "eq:intro-theta-coefficients",
+        "eq:bessel-mellin",
+        "eq:ray-mellin",
+        "eq:theta-cusp-coordinates",
+        "eq:general-twisted-theta-definition",
+        "eq:theta-cusp-automorphy",
+        "eq:dual-cusp-mellin-series",
+        "eq:theta-mellin-functional-equation",
+        "eq:theta-mellin-inversion",
+        "lem:reflection-uniformity",
+        "eq:ray-kernel",
+        "eq:theta-weight-decay",
+        "lem:reflection"
+      ],
+      "cites": [
+        "DR",
+        "Pat77",
+        "DLMF",
+        "IK04"
+      ],
+      "proved_in_lines": [
+        2904
+      ]
+    },
+    {
+      "key": "lem:quadratic",
+      "label": "lem:quadratic",
+      "kind": "Lemma",
+      "number": "6.5",
+      "title": "",
+      "section": "sec:reflection",
+      "line_start": 1886,
+      "line_end": 1899,
+      "statement_refs": [],
+      "proof_refs": [],
+      "refs": [],
+      "cites": [
+        "GL"
+      ],
+      "proved_in_lines": [
+        1900
+      ]
+    },
+    {
+      "key": "lem:squarefree-completed",
+      "label": "lem:squarefree-completed",
+      "kind": "Lemma",
+      "number": "6.6",
+      "title": "",
+      "section": "sec:reflection",
+      "line_start": 1923,
+      "line_end": 1936,
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:recip",
+        "lem:reflection-uniformity",
+        "eq:reflection",
+        "eq:theta-support",
+        "lem:theta-bounds",
+        "eq:prepared-theta-sum",
+        "lem:smooth",
+        "eq:smooth-pointwise",
+        "lem:quadratic",
+        "eq:integral-mean-square",
+        "eq:theta-separated-columns",
+        "eq:prepared-mean-square",
+        "eq:auxiliary-conductor-bound",
+        "eq:squarefree-completed"
+      ],
+      "refs": [
+        "eq:recip",
+        "lem:reflection-uniformity",
+        "eq:reflection",
+        "eq:theta-support",
+        "lem:theta-bounds",
+        "eq:prepared-theta-sum",
+        "lem:smooth",
+        "eq:smooth-pointwise",
+        "lem:quadratic",
+        "eq:integral-mean-square",
+        "eq:theta-separated-columns",
+        "eq:prepared-mean-square",
+        "eq:auxiliary-conductor-bound",
+        "eq:squarefree-completed"
+      ],
+      "cites": [],
+      "proved_in_lines": [
+        1937
+      ]
+    },
+    {
+      "key": "lem:first-transfer",
+      "label": "lem:first-transfer",
+      "kind": "Lemma",
+      "number": "7.1",
+      "title": "",
+      "section": "sec:transfer-proof",
+      "line_start": 2263,
+      "line_end": 2272,
+      "statement_refs": [
+        "prop:transfer"
+      ],
+      "proof_refs": [
+        "lem:poisson",
+        "eq:convert1",
+        "eq:quotient",
+        "lem:smooth-mean-square"
+      ],
+      "refs": [
+        "prop:transfer",
+        "lem:poisson",
+        "eq:convert1",
+        "eq:quotient",
+        "lem:smooth-mean-square"
+      ],
+      "cites": [],
+      "proved_in_lines": [
+        2273
+      ]
+    },
+    {
+      "key": "lem:arithmetic-poisson",
+      "label": "lem:arithmetic-poisson",
+      "kind": "Lemma",
+      "number": "7.2",
+      "title": "Second Poisson identity",
+      "section": "sec:transfer-proof",
+      "line_start": 2407,
+      "line_end": 2418,
+      "statement_refs": [],
+      "proof_refs": [
+        "lem:poisson",
+        "eq:convert2",
+        "eq:quotient",
+        "eq:crt-a",
+        "eq:common-poisson-output",
+        "eq:arithmetic-poisson-identity"
+      ],
+      "refs": [
+        "lem:poisson",
+        "eq:convert2",
+        "eq:quotient",
+        "eq:crt-a",
+        "eq:common-poisson-output",
+        "eq:arithmetic-poisson-identity"
+      ],
+      "cites": [],
+      "proved_in_lines": [
+        2420
+      ]
+    },
+    {
+      "key": "lem:second-transfer",
+      "label": "lem:second-transfer",
+      "kind": "Lemma",
+      "number": "7.3",
+      "title": "",
+      "section": "sec:transfer-proof",
+      "line_start": 2496,
+      "line_end": 2506,
+      "statement_refs": [
+        "eq:transfer-summary"
+      ],
+      "proof_refs": [
+        "lem:arithmetic-poisson",
+        "eq:common-poisson-output",
+        "eq:first-transfer-forms",
+        "lem:remove-exclusions",
+        "eq:child-column-lower-bound",
+        "lem:smooth-mean-square"
+      ],
+      "refs": [
+        "eq:transfer-summary",
+        "lem:arithmetic-poisson",
+        "eq:common-poisson-output",
+        "eq:first-transfer-forms",
+        "lem:remove-exclusions",
+        "eq:child-column-lower-bound",
+        "lem:smooth-mean-square"
+      ],
+      "cites": [],
+      "proved_in_lines": [
+        2507
+      ]
+    },
+    {
+      "key": "lem:smooth",
+      "label": "lem:smooth",
+      "kind": "Lemma",
+      "number": "B.1",
+      "title": "",
+      "section": "app:weights",
+      "line_start": 3491,
+      "line_end": 3505,
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:smooth-separation"
+      ],
+      "refs": [
+        "eq:smooth-separation"
+      ],
+      "cites": [
+        "PY19"
+      ],
+      "proved_in_lines": [
+        3506
+      ]
+    },
+    {
+      "key": "lem:smooth-mean-square",
+      "label": "lem:smooth-mean-square",
+      "kind": "Lemma",
+      "number": "B.2",
+      "title": "",
+      "section": "app:weights",
+      "line_start": 3566,
+      "line_end": 3587,
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:smooth-separation",
+        "lem:smooth",
+        "eq:coupled-mean-square"
+      ],
+      "refs": [
+        "eq:smooth-separation",
+        "lem:smooth",
+        "eq:coupled-mean-square"
+      ],
+      "cites": [],
+      "proved_in_lines": [
+        3588
+      ]
+    },
+    {
+      "key": "lem:recombine",
+      "label": "lem:recombine",
+      "kind": "Lemma",
+      "number": "B.3",
+      "title": "",
+      "section": "app:weights",
+      "line_start": 3621,
+      "line_end": 3638,
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:integral-mean-square"
+      ],
+      "refs": [
+        "eq:integral-mean-square"
+      ],
+      "cites": [],
+      "proved_in_lines": [
+        3639
+      ]
+    }
+  ],
+  "label_owner": {
+    "sec:intro": "sec:intro",
+    "thm:main": "thm:main",
+    "cor:primes-ap": "cor:primes-ap",
+    "eq:intro-classical-region": "sec:intro",
+    "eq:intro-vk-region": "sec:intro",
+    "sec:outline": "sec:outline",
+    "eq:power-savings": "sec:outline",
+    "eq:intro-family": "sec:outline",
+    "eq:intro-ms": "sec:outline",
+    "eq:A_u-vs-A_1": "sec:outline",
+    "eq:intro-extraction": "sec:outline",
+    "eq:intro-gauss-sum": "sec:outline",
+    "eq:intro-gauss-family": "sec:outline",
+    "eq:intro-poisson-comparison": "sec:outline",
+    "eq:intro-dual-ms": "sec:outline",
+    "eq:intro-theta-coefficients": "sec:outline",
+    "eq:intro-theta-family": "sec:outline",
+    "eq:intro-completed-theta-sum": "sec:outline",
+    "eq:intro-dual-theta-sum": "sec:outline",
+    "eq:intro-quadratic-twist": "sec:outline",
+    "eq:intro-completed-ms": "sec:outline",
+    "eq:intro-cube-completion": "sec:outline",
+    "eq:intro-cube-weight": "sec:outline",
+    "eq:intro-cube-inversion": "sec:outline",
+    "eq:intro-cube-target": "sec:outline",
+    "eq:intro-short-cube-ms": "sec:outline",
+    "eq:intro-cube-cutoff": "sec:outline",
+    "eq:intro-long-cube-ms": "sec:outline",
+    "eq:intro-energy-target": "sec:outline",
+    "sec:reduction": "sec:reduction",
+    "thm:ms": "thm:ms",
+    "eq:ms": "thm:ms",
+    "eq:prime-extract": "sec:reduction",
+    "eq:mobius-saving": "sec:reduction",
+    "sec:initialization": "sec:initialization",
+    "lem:arithmetic": "lem:arithmetic",
+    "eq:recip": "lem:arithmetic",
+    "eq:gj": "lem:arithmetic",
+    "eq:g": "lem:arithmetic",
+    "eq:convert1": "lem:arithmetic",
+    "eq:convert2": "lem:arithmetic",
+    "eq:crt-a": "lem:arithmetic",
+    "eq:quotient": "lem:arithmetic",
+    "lem:poisson": "lem:poisson",
+    "eq:poisson": "lem:poisson",
+    "eq:energy": "eq:energy",
+    "lem:remove-exclusions": "lem:remove-exclusions",
+    "eq:remove-exclusions": "lem:remove-exclusions",
+    "prop:poisson-reduction": "prop:poisson-reduction",
+    "eq:initial-scales": "prop:poisson-reduction",
+    "eq:auxiliary-target": "prop:poisson-reduction",
+    "eq:expanded-ms": "sec:initialization",
+    "eq:initial-poisson-rows": "sec:initialization",
+    "eq:initial-paired-gauss": "sec:initialization",
+    "eq:initial-column-output": "sec:initialization",
+    "eq:weighted": "sec:initialization",
+    "sec:descent": "sec:descent",
+    "prop:canonical": "prop:canonical",
+    "eq:positive-gap": "prop:canonical",
+    "eq:canonical-bound": "prop:canonical",
+    "eq:T": "sec:descent",
+    "eq:completed-twist": "sec:descent",
+    "prop:R": "prop:R",
+    "eq:R": "prop:R",
+    "eq:cube-cutoff": "sec:descent",
+    "lem:cube-reduction": "lem:cube-reduction",
+    "eq:cube-reduction": "lem:cube-reduction",
+    "eq:cube-inverse": "sec:descent",
+    "eq:short-cube-bound": "sec:descent",
+    "eq:smoothed-energy": "sec:descent",
+    "prop:transfer": "prop:transfer",
+    "eq:transfer-summary": "prop:transfer",
+    "eq:transfer-scales": "prop:transfer",
+    "sec:canonical-proof": "sec:descent",
+    "sec:completion": "sec:descent",
+    "eq:initial-positive-gap": "sec:descent",
+    "sec:reflection": "sec:reflection",
+    "eq:cubic-theta-definition": "sec:reflection",
+    "eq:twisted-theta-definition": "sec:reflection",
+    "lem:theta-realization": "lem:theta-realization",
+    "eq:T-theta": "lem:theta-realization",
+    "eq:theta-twist-translates": "lem:theta-realization",
+    "eq:theta-local-factors": "sec:reflection",
+    "eq:theta-weight": "sec:reflection",
+    "eq:theta-cusp-representatives": "sec:reflection",
+    "eq:cusp-coefficient-definition": "sec:reflection",
+    "lem:reflection": "lem:reflection",
+    "eq:reflection": "lem:reflection",
+    "lem:reflection-uniformity": "lem:reflection-uniformity",
+    "lem:theta-bounds": "lem:theta-bounds",
+    "eq:theta-support": "lem:theta-bounds",
+    "eq:theta-coefficient-bound": "lem:theta-bounds",
+    "eq:theta-weight-decay": "lem:theta-bounds",
+    "lem:quadratic": "lem:quadratic",
+    "eq:Q": "lem:quadratic",
+    "lem:squarefree-completed": "lem:squarefree-completed",
+    "eq:squarefree-completed": "lem:squarefree-completed",
+    "eq:prepared-theta-sum": "sec:reflection",
+    "eq:auxiliary-conductor-bound": "sec:reflection",
+    "eq:theta-row-twist": "sec:reflection",
+    "eq:residual-quadratic-factor": "sec:reflection",
+    "eq:theta-separated-columns": "sec:reflection",
+    "eq:prepared-mean-square": "sec:reflection",
+    "sec:transfer-proof": "sec:transfer-proof",
+    "eq:P": "sec:transfer-proof",
+    "eq:first-transfer-forms": "sec:transfer-proof",
+    "lem:first-transfer": "lem:first-transfer",
+    "eq:paired-first-gauss": "sec:transfer-proof",
+    "eq:common-mobius-sum": "sec:transfer-proof",
+    "eq:common-poisson-output": "sec:transfer-proof",
+    "lem:arithmetic-poisson": "lem:arithmetic-poisson",
+    "eq:arithmetic-poisson-identity": "lem:arithmetic-poisson",
+    "lem:second-transfer": "lem:second-transfer",
+    "eq:child-column-lower-bound": "sec:transfer-proof",
+    "sec:arithmetic": "sec:arithmetic",
+    "app:gauss-identities": "sec:arithmetic",
+    "eq:quadratic-gaussian": "sec:arithmetic",
+    "app:fixed-ray": "sec:arithmetic",
+    "eq:general-twisted-theta-definition": "sec:arithmetic",
+    "eq:theta-local-fourier": "sec:arithmetic",
+    "eq:theta-factorized-shifts": "sec:arithmetic",
+    "eq:ray-fourier": "sec:arithmetic",
+    "eq:cusp-fourier-coefficients": "sec:arithmetic",
+    "eq:conjugate-cusp-coefficients": "sec:arithmetic",
+    "eq:theta-cusp-automorphy": "sec:arithmetic",
+    "eq:theta-cusp-coordinates": "sec:arithmetic",
+    "eq:ray-multiplier": "sec:arithmetic",
+    "eq:ray-additive-crt": "sec:arithmetic",
+    "eq:ray-local-transform": "sec:arithmetic",
+    "eq:theta-mellin-inversion": "sec:arithmetic",
+    "eq:fourier-derivative": "sec:arithmetic",
+    "eq:bessel-mellin": "sec:arithmetic",
+    "eq:ray-mellin": "sec:arithmetic",
+    "eq:dual-cusp-mellin": "sec:arithmetic",
+    "eq:theta-mellin-functional-equation": "sec:arithmetic",
+    "eq:dual-cusp-mellin-series": "sec:arithmetic",
+    "eq:ray-kernel": "sec:arithmetic",
+    "app:weights": "app:weights",
+    "lem:smooth": "lem:smooth",
+    "eq:smooth-separation": "lem:smooth",
+    "eq:smooth-pointwise": "app:weights",
+    "eq:smooth-weight-bound": "app:weights",
+    "lem:smooth-mean-square": "lem:smooth-mean-square",
+    "eq:coupled-mean-square": "lem:smooth-mean-square",
+    "eq:kernel-bilinear-integral": "app:weights",
+    "lem:recombine": "lem:recombine",
+    "eq:integral-mean-square": "lem:recombine"
+  },
+  "item_edges": [
+    {
+      "from": "thm:main",
+      "to": "thm:ms",
+      "via": "eq:ms"
+    },
+    {
+      "from": "thm:main",
+      "to": "thm:ms",
+      "via": "thm:ms"
+    },
+    {
+      "from": "thm:main",
+      "to": "sec:reduction",
+      "via": "eq:mobius-saving"
+    },
+    {
+      "from": "thm:ms",
+      "to": "sec:reduction",
+      "via": "eq:mobius-saving"
+    },
+    {
+      "from": "thm:ms",
+      "to": "thm:main",
+      "via": "thm:main"
+    },
+    {
+      "from": "thm:ms",
+      "to": "prop:poisson-reduction",
+      "via": "eq:initial-scales"
+    },
+    {
+      "from": "thm:ms",
+      "to": "prop:canonical",
+      "via": "prop:canonical"
+    },
+    {
+      "from": "thm:ms",
+      "to": "prop:poisson-reduction",
+      "via": "eq:auxiliary-target"
+    },
+    {
+      "from": "thm:ms",
+      "to": "prop:poisson-reduction",
+      "via": "prop:poisson-reduction"
+    },
+    {
+      "from": "lem:arithmetic",
+      "to": "sec:arithmetic",
+      "via": "eq:quadratic-gaussian"
+    },
+    {
+      "from": "lem:remove-exclusions",
+      "to": "lem:arithmetic",
+      "via": "eq:crt-a"
+    },
+    {
+      "from": "prop:poisson-reduction",
+      "to": "thm:ms",
+      "via": "thm:ms"
+    },
+    {
+      "from": "prop:poisson-reduction",
+      "to": "lem:poisson",
+      "via": "lem:poisson"
+    },
+    {
+      "from": "prop:poisson-reduction",
+      "to": "lem:arithmetic",
+      "via": "eq:convert2"
+    },
+    {
+      "from": "prop:poisson-reduction",
+      "to": "lem:arithmetic",
+      "via": "eq:quotient"
+    },
+    {
+      "from": "prop:poisson-reduction",
+      "to": "sec:initialization",
+      "via": "eq:initial-paired-gauss"
+    },
+    {
+      "from": "prop:poisson-reduction",
+      "to": "sec:initialization",
+      "via": "eq:initial-poisson-rows"
+    },
+    {
+      "from": "prop:poisson-reduction",
+      "to": "sec:initialization",
+      "via": "eq:expanded-ms"
+    },
+    {
+      "from": "prop:poisson-reduction",
+      "to": "lem:arithmetic",
+      "via": "eq:crt-a"
+    },
+    {
+      "from": "prop:poisson-reduction",
+      "to": "sec:initialization",
+      "via": "eq:initial-column-output"
+    },
+    {
+      "from": "prop:poisson-reduction",
+      "to": "lem:remove-exclusions",
+      "via": "lem:remove-exclusions"
+    },
+    {
+      "from": "prop:poisson-reduction",
+      "to": "lem:smooth-mean-square",
+      "via": "lem:smooth-mean-square"
+    },
+    {
+      "from": "prop:poisson-reduction",
+      "to": "thm:ms",
+      "via": "eq:ms"
+    },
+    {
+      "from": "prop:canonical",
+      "to": "eq:energy",
+      "via": "eq:energy"
+    },
+    {
+      "from": "prop:canonical",
+      "to": "lem:cube-reduction",
+      "via": "lem:cube-reduction"
+    },
+    {
+      "from": "prop:canonical",
+      "to": "prop:transfer",
+      "via": "prop:transfer"
+    },
+    {
+      "from": "prop:canonical",
+      "to": "prop:transfer",
+      "via": "eq:transfer-summary"
+    },
+    {
+      "from": "prop:canonical",
+      "to": "prop:transfer",
+      "via": "eq:transfer-scales"
+    },
+    {
+      "from": "prop:canonical",
+      "to": "lem:cube-reduction",
+      "via": "eq:cube-reduction"
+    },
+    {
+      "from": "prop:R",
+      "to": "sec:descent",
+      "via": "eq:completed-twist"
+    },
+    {
+      "from": "prop:R",
+      "to": "lem:squarefree-completed",
+      "via": "lem:squarefree-completed"
+    },
+    {
+      "from": "lem:cube-reduction",
+      "to": "sec:descent",
+      "via": "eq:T"
+    },
+    {
+      "from": "lem:cube-reduction",
+      "to": "sec:descent",
+      "via": "eq:cube-inverse"
+    },
+    {
+      "from": "lem:cube-reduction",
+      "to": "prop:R",
+      "via": "prop:R"
+    },
+    {
+      "from": "prop:transfer",
+      "to": "eq:energy",
+      "via": "eq:energy"
+    },
+    {
+      "from": "prop:transfer",
+      "to": "lem:second-transfer",
+      "via": "lem:second-transfer"
+    },
+    {
+      "from": "prop:transfer",
+      "to": "lem:first-transfer",
+      "via": "lem:first-transfer"
+    },
+    {
+      "from": "lem:theta-realization",
+      "to": "sec:outline",
+      "via": "eq:intro-theta-coefficients"
+    },
+    {
+      "from": "lem:theta-realization",
+      "to": "sec:descent",
+      "via": "eq:T"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:descent",
+      "via": "eq:T"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:reflection",
+      "via": "eq:twisted-theta-definition"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "lem:theta-realization",
+      "via": "eq:theta-twist-translates"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-local-fourier"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:outline",
+      "via": "eq:intro-gauss-sum"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-fourier"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-factorized-shifts"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:reflection",
+      "via": "eq:cusp-coefficient-definition"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:reflection",
+      "via": "eq:theta-cusp-representatives"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "lem:theta-bounds",
+      "via": "eq:theta-support"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "lem:theta-bounds",
+      "via": "eq:theta-coefficient-bound"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "lem:theta-bounds",
+      "via": "lem:theta-bounds"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:reflection",
+      "via": "eq:theta-local-factors"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-multiplier"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-local-transform"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-additive-crt"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:reflection",
+      "via": "eq:residual-quadratic-factor"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:reflection",
+      "via": "eq:theta-weight"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "lem:theta-realization",
+      "via": "eq:T-theta"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:outline",
+      "via": "eq:intro-theta-coefficients"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:arithmetic",
+      "via": "eq:bessel-mellin"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-mellin"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-cusp-coordinates"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:arithmetic",
+      "via": "eq:general-twisted-theta-definition"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-cusp-automorphy"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:arithmetic",
+      "via": "eq:dual-cusp-mellin-series"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-mellin-functional-equation"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-mellin-inversion"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "lem:reflection-uniformity",
+      "via": "lem:reflection-uniformity"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-kernel"
+    },
+    {
+      "from": "lem:reflection",
+      "to": "lem:theta-bounds",
+      "via": "eq:theta-weight-decay"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "lem:reflection",
+      "via": "lem:reflection"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:reflection",
+      "via": "eq:twisted-theta-definition"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "lem:theta-realization",
+      "via": "eq:theta-twist-translates"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-local-fourier"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:outline",
+      "via": "eq:intro-gauss-sum"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-fourier"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-factorized-shifts"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:reflection",
+      "via": "eq:cusp-coefficient-definition"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:reflection",
+      "via": "eq:theta-cusp-representatives"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "lem:theta-bounds",
+      "via": "eq:theta-support"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "lem:theta-bounds",
+      "via": "eq:theta-coefficient-bound"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "lem:theta-bounds",
+      "via": "lem:theta-bounds"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:reflection",
+      "via": "eq:theta-local-factors"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-multiplier"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-local-transform"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-additive-crt"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "lem:reflection",
+      "via": "eq:reflection"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:reflection",
+      "via": "eq:residual-quadratic-factor"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:reflection",
+      "via": "eq:theta-weight"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:descent",
+      "via": "eq:T"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "lem:theta-realization",
+      "via": "eq:T-theta"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:outline",
+      "via": "eq:intro-theta-coefficients"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:arithmetic",
+      "via": "eq:bessel-mellin"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-mellin"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-cusp-coordinates"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:arithmetic",
+      "via": "eq:general-twisted-theta-definition"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-cusp-automorphy"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:arithmetic",
+      "via": "eq:dual-cusp-mellin-series"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-mellin-functional-equation"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-mellin-inversion"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-kernel"
+    },
+    {
+      "from": "lem:reflection-uniformity",
+      "to": "lem:theta-bounds",
+      "via": "eq:theta-weight-decay"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:reflection",
+      "via": "eq:twisted-theta-definition"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "lem:theta-realization",
+      "via": "eq:theta-twist-translates"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-local-fourier"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:outline",
+      "via": "eq:intro-gauss-sum"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-fourier"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-factorized-shifts"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:reflection",
+      "via": "eq:cusp-coefficient-definition"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:reflection",
+      "via": "eq:theta-cusp-representatives"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:reflection",
+      "via": "eq:theta-local-factors"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-multiplier"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-local-transform"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-additive-crt"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "lem:reflection",
+      "via": "eq:reflection"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:reflection",
+      "via": "eq:residual-quadratic-factor"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:reflection",
+      "via": "eq:theta-weight"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:descent",
+      "via": "eq:T"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "lem:theta-realization",
+      "via": "eq:T-theta"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:outline",
+      "via": "eq:intro-theta-coefficients"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:arithmetic",
+      "via": "eq:bessel-mellin"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-mellin"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-cusp-coordinates"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:arithmetic",
+      "via": "eq:general-twisted-theta-definition"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-cusp-automorphy"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:arithmetic",
+      "via": "eq:dual-cusp-mellin-series"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-mellin-functional-equation"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:arithmetic",
+      "via": "eq:theta-mellin-inversion"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "lem:reflection-uniformity",
+      "via": "lem:reflection-uniformity"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "sec:arithmetic",
+      "via": "eq:ray-kernel"
+    },
+    {
+      "from": "lem:theta-bounds",
+      "to": "lem:reflection",
+      "via": "lem:reflection"
+    },
+    {
+      "from": "lem:squarefree-completed",
+      "to": "lem:arithmetic",
+      "via": "eq:recip"
+    },
+    {
+      "from": "lem:squarefree-completed",
+      "to": "lem:reflection-uniformity",
+      "via": "lem:reflection-uniformity"
+    },
+    {
+      "from": "lem:squarefree-completed",
+      "to": "lem:reflection",
+      "via": "eq:reflection"
+    },
+    {
+      "from": "lem:squarefree-completed",
+      "to": "lem:theta-bounds",
+      "via": "eq:theta-support"
+    },
+    {
+      "from": "lem:squarefree-completed",
+      "to": "lem:theta-bounds",
+      "via": "lem:theta-bounds"
+    },
+    {
+      "from": "lem:squarefree-completed",
+      "to": "sec:reflection",
+      "via": "eq:prepared-theta-sum"
+    },
+    {
+      "from": "lem:squarefree-completed",
+      "to": "lem:smooth",
+      "via": "lem:smooth"
+    },
+    {
+      "from": "lem:squarefree-completed",
+      "to": "app:weights",
+      "via": "eq:smooth-pointwise"
+    },
+    {
+      "from": "lem:squarefree-completed",
+      "to": "lem:quadratic",
+      "via": "lem:quadratic"
+    },
+    {
+      "from": "lem:squarefree-completed",
+      "to": "lem:recombine",
+      "via": "eq:integral-mean-square"
+    },
+    {
+      "from": "lem:squarefree-completed",
+      "to": "sec:reflection",
+      "via": "eq:theta-separated-columns"
+    },
+    {
+      "from": "lem:squarefree-completed",
+      "to": "sec:reflection",
+      "via": "eq:prepared-mean-square"
+    },
+    {
+      "from": "lem:squarefree-completed",
+      "to": "sec:reflection",
+      "via": "eq:auxiliary-conductor-bound"
+    },
+    {
+      "from": "lem:first-transfer",
+      "to": "prop:transfer",
+      "via": "prop:transfer"
+    },
+    {
+      "from": "lem:first-transfer",
+      "to": "lem:poisson",
+      "via": "lem:poisson"
+    },
+    {
+      "from": "lem:first-transfer",
+      "to": "lem:arithmetic",
+      "via": "eq:convert1"
+    },
+    {
+      "from": "lem:first-transfer",
+      "to": "lem:arithmetic",
+      "via": "eq:quotient"
+    },
+    {
+      "from": "lem:first-transfer",
+      "to": "lem:smooth-mean-square",
+      "via": "lem:smooth-mean-square"
+    },
+    {
+      "from": "lem:arithmetic-poisson",
+      "to": "lem:poisson",
+      "via": "lem:poisson"
+    },
+    {
+      "from": "lem:arithmetic-poisson",
+      "to": "lem:arithmetic",
+      "via": "eq:convert2"
+    },
+    {
+      "from": "lem:arithmetic-poisson",
+      "to": "lem:arithmetic",
+      "via": "eq:quotient"
+    },
+    {
+      "from": "lem:arithmetic-poisson",
+      "to": "lem:arithmetic",
+      "via": "eq:crt-a"
+    },
+    {
+      "from": "lem:arithmetic-poisson",
+      "to": "sec:transfer-proof",
+      "via": "eq:common-poisson-output"
+    },
+    {
+      "from": "lem:second-transfer",
+      "to": "prop:transfer",
+      "via": "eq:transfer-summary"
+    },
+    {
+      "from": "lem:second-transfer",
+      "to": "lem:arithmetic-poisson",
+      "via": "lem:arithmetic-poisson"
+    },
+    {
+      "from": "lem:second-transfer",
+      "to": "sec:transfer-proof",
+      "via": "eq:common-poisson-output"
+    },
+    {
+      "from": "lem:second-transfer",
+      "to": "sec:transfer-proof",
+      "via": "eq:first-transfer-forms"
+    },
+    {
+      "from": "lem:second-transfer",
+      "to": "lem:remove-exclusions",
+      "via": "lem:remove-exclusions"
+    },
+    {
+      "from": "lem:second-transfer",
+      "to": "sec:transfer-proof",
+      "via": "eq:child-column-lower-bound"
+    },
+    {
+      "from": "lem:second-transfer",
+      "to": "lem:smooth-mean-square",
+      "via": "lem:smooth-mean-square"
+    },
+    {
+      "from": "lem:smooth-mean-square",
+      "to": "lem:smooth",
+      "via": "eq:smooth-separation"
+    },
+    {
+      "from": "lem:smooth-mean-square",
+      "to": "lem:smooth",
+      "via": "lem:smooth"
+    },
+    {
+      "from": "sec:intro",
+      "to": "sec:reduction",
+      "via": "sec:reduction"
+    },
+    {
+      "from": "sec:intro",
+      "to": "thm:ms",
+      "via": "thm:ms"
+    },
+    {
+      "from": "sec:intro",
+      "to": "sec:descent",
+      "via": "sec:completion"
+    },
+    {
+      "from": "sec:intro",
+      "to": "thm:main",
+      "via": "thm:main"
+    },
+    {
+      "from": "sec:intro",
+      "to": "sec:outline",
+      "via": "sec:outline"
+    },
+    {
+      "from": "sec:intro",
+      "to": "sec:initialization",
+      "via": "sec:initialization"
+    },
+    {
+      "from": "sec:intro",
+      "to": "sec:descent",
+      "via": "sec:descent"
+    },
+    {
+      "from": "sec:intro",
+      "to": "sec:reflection",
+      "via": "sec:reflection"
+    },
+    {
+      "from": "sec:intro",
+      "to": "sec:transfer-proof",
+      "via": "sec:transfer-proof"
+    },
+    {
+      "from": "sec:intro",
+      "to": "sec:arithmetic",
+      "via": "sec:arithmetic"
+    },
+    {
+      "from": "sec:intro",
+      "to": "app:weights",
+      "via": "app:weights"
+    },
+    {
+      "from": "sec:outline",
+      "to": "thm:main",
+      "via": "thm:main"
+    },
+    {
+      "from": "sec:outline",
+      "to": "sec:reduction",
+      "via": "sec:reduction"
+    },
+    {
+      "from": "sec:outline",
+      "to": "sec:transfer-proof",
+      "via": "sec:transfer-proof"
+    },
+    {
+      "from": "sec:outline",
+      "to": "thm:ms",
+      "via": "thm:ms"
+    },
+    {
+      "from": "sec:outline",
+      "to": "sec:arithmetic",
+      "via": "app:gauss-identities"
+    },
+    {
+      "from": "sec:outline",
+      "to": "sec:initialization",
+      "via": "sec:initialization"
+    },
+    {
+      "from": "sec:outline",
+      "to": "sec:reflection",
+      "via": "eq:cubic-theta-definition"
+    },
+    {
+      "from": "sec:outline",
+      "to": "sec:arithmetic",
+      "via": "app:fixed-ray"
+    },
+    {
+      "from": "sec:outline",
+      "to": "lem:reflection",
+      "via": "lem:reflection"
+    },
+    {
+      "from": "sec:outline",
+      "to": "sec:reflection",
+      "via": "eq:theta-weight"
+    },
+    {
+      "from": "sec:outline",
+      "to": "lem:reflection-uniformity",
+      "via": "lem:reflection-uniformity"
+    },
+    {
+      "from": "sec:outline",
+      "to": "prop:R",
+      "via": "prop:R"
+    },
+    {
+      "from": "sec:outline",
+      "to": "prop:canonical",
+      "via": "prop:canonical"
+    },
+    {
+      "from": "sec:outline",
+      "to": "eq:energy",
+      "via": "eq:energy"
+    },
+    {
+      "from": "sec:outline",
+      "to": "prop:transfer",
+      "via": "prop:transfer"
+    },
+    {
+      "from": "sec:outline",
+      "to": "sec:descent",
+      "via": "sec:descent"
+    },
+    {
+      "from": "sec:reduction",
+      "to": "sec:outline",
+      "via": "eq:intro-family"
+    },
+    {
+      "from": "sec:reduction",
+      "to": "thm:main",
+      "via": "thm:main"
+    },
+    {
+      "from": "sec:reduction",
+      "to": "thm:ms",
+      "via": "thm:ms"
+    },
+    {
+      "from": "sec:reduction",
+      "to": "sec:descent",
+      "via": "sec:completion"
+    },
+    {
+      "from": "sec:reduction",
+      "to": "thm:ms",
+      "via": "eq:ms"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "thm:ms",
+      "via": "thm:ms"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "prop:poisson-reduction",
+      "via": "prop:poisson-reduction"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "thm:ms",
+      "via": "eq:ms"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "sec:outline",
+      "via": "eq:intro-gauss-sum"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "sec:arithmetic",
+      "via": "app:gauss-identities"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "lem:arithmetic",
+      "via": "eq:convert2"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "lem:arithmetic",
+      "via": "eq:convert1"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "lem:poisson",
+      "via": "eq:poisson"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "lem:arithmetic",
+      "via": "eq:crt-a"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "lem:poisson",
+      "via": "lem:poisson"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "lem:arithmetic",
+      "via": "eq:quotient"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "prop:poisson-reduction",
+      "via": "eq:initial-scales"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "lem:remove-exclusions",
+      "via": "lem:remove-exclusions"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "prop:poisson-reduction",
+      "via": "eq:auxiliary-target"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "lem:smooth-mean-square",
+      "via": "lem:smooth-mean-square"
+    },
+    {
+      "from": "sec:descent",
+      "to": "eq:energy",
+      "via": "eq:energy"
+    },
+    {
+      "from": "sec:descent",
+      "to": "lem:remove-exclusions",
+      "via": "lem:remove-exclusions"
+    },
+    {
+      "from": "sec:descent",
+      "to": "sec:reflection",
+      "via": "sec:reflection"
+    },
+    {
+      "from": "sec:descent",
+      "to": "sec:transfer-proof",
+      "via": "sec:transfer-proof"
+    },
+    {
+      "from": "sec:descent",
+      "to": "lem:cube-reduction",
+      "via": "lem:cube-reduction"
+    },
+    {
+      "from": "sec:descent",
+      "to": "prop:transfer",
+      "via": "prop:transfer"
+    },
+    {
+      "from": "sec:descent",
+      "to": "prop:R",
+      "via": "prop:R"
+    },
+    {
+      "from": "sec:descent",
+      "to": "lem:cube-reduction",
+      "via": "eq:cube-reduction"
+    },
+    {
+      "from": "sec:descent",
+      "to": "lem:first-transfer",
+      "via": "lem:first-transfer"
+    },
+    {
+      "from": "sec:descent",
+      "to": "lem:second-transfer",
+      "via": "lem:second-transfer"
+    },
+    {
+      "from": "sec:descent",
+      "to": "prop:canonical",
+      "via": "prop:canonical"
+    },
+    {
+      "from": "sec:descent",
+      "to": "prop:transfer",
+      "via": "eq:transfer-summary"
+    },
+    {
+      "from": "sec:descent",
+      "to": "prop:transfer",
+      "via": "eq:transfer-scales"
+    },
+    {
+      "from": "sec:descent",
+      "to": "thm:ms",
+      "via": "thm:ms"
+    },
+    {
+      "from": "sec:descent",
+      "to": "prop:poisson-reduction",
+      "via": "eq:initial-scales"
+    },
+    {
+      "from": "sec:descent",
+      "to": "prop:poisson-reduction",
+      "via": "eq:auxiliary-target"
+    },
+    {
+      "from": "sec:descent",
+      "to": "prop:poisson-reduction",
+      "via": "prop:poisson-reduction"
+    },
+    {
+      "from": "sec:descent",
+      "to": "thm:ms",
+      "via": "eq:ms"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "prop:R",
+      "via": "prop:R"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "sec:descent",
+      "via": "eq:T"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "sec:descent",
+      "via": "eq:completed-twist"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "sec:outline",
+      "via": "eq:intro-theta-coefficients"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "lem:theta-realization",
+      "via": "eq:T-theta"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "lem:theta-realization",
+      "via": "eq:theta-twist-translates"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "sec:arithmetic",
+      "via": "app:fixed-ray"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "lem:arithmetic",
+      "via": "eq:recip"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "sec:arithmetic",
+      "via": "eq:cusp-fourier-coefficients"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "sec:arithmetic",
+      "via": "eq:conjugate-cusp-coefficients"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "lem:reflection",
+      "via": "lem:reflection"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "lem:reflection-uniformity",
+      "via": "lem:reflection-uniformity"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "lem:theta-bounds",
+      "via": "lem:theta-bounds"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "lem:reflection",
+      "via": "eq:reflection"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "lem:theta-bounds",
+      "via": "eq:theta-support"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "lem:smooth",
+      "via": "lem:smooth"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "app:weights",
+      "via": "eq:smooth-pointwise"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "lem:quadratic",
+      "via": "lem:quadratic"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "lem:recombine",
+      "via": "eq:integral-mean-square"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "lem:squarefree-completed",
+      "via": "eq:squarefree-completed"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "lem:squarefree-completed",
+      "via": "lem:squarefree-completed"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "prop:R",
+      "via": "eq:R"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "prop:transfer",
+      "via": "prop:transfer"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "sec:descent",
+      "via": "eq:smoothed-energy"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "eq:energy",
+      "via": "eq:energy"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "lem:smooth-mean-square",
+      "via": "lem:smooth-mean-square"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "lem:remove-exclusions",
+      "via": "lem:remove-exclusions"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "lem:poisson",
+      "via": "lem:poisson"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "lem:arithmetic",
+      "via": "eq:convert1"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "lem:arithmetic",
+      "via": "eq:quotient"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "lem:arithmetic",
+      "via": "eq:convert2"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "lem:arithmetic",
+      "via": "eq:crt-a"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "lem:arithmetic-poisson",
+      "via": "eq:arithmetic-poisson-identity"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "lem:arithmetic-poisson",
+      "via": "lem:arithmetic-poisson"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "lem:second-transfer",
+      "via": "lem:second-transfer"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "lem:first-transfer",
+      "via": "lem:first-transfer"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "prop:transfer",
+      "via": "eq:transfer-summary"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "lem:arithmetic",
+      "via": "lem:arithmetic"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "lem:arithmetic",
+      "via": "eq:gj"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "lem:arithmetic",
+      "via": "eq:crt-a"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "lem:arithmetic",
+      "via": "eq:recip"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "lem:arithmetic",
+      "via": "eq:g"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "lem:arithmetic",
+      "via": "eq:quotient"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "lem:arithmetic",
+      "via": "eq:convert1"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "lem:arithmetic",
+      "via": "eq:convert2"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "lem:reflection",
+      "via": "lem:reflection"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "sec:descent",
+      "via": "eq:T"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "lem:reflection-uniformity",
+      "via": "lem:reflection-uniformity"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "lem:theta-bounds",
+      "via": "lem:theta-bounds"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "sec:reflection",
+      "via": "eq:theta-local-factors"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "sec:reflection",
+      "via": "eq:cubic-theta-definition"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "sec:reflection",
+      "via": "eq:cusp-coefficient-definition"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "sec:reflection",
+      "via": "eq:theta-cusp-representatives"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "sec:outline",
+      "via": "eq:intro-gauss-sum"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "sec:reflection",
+      "via": "eq:twisted-theta-definition"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "lem:theta-realization",
+      "via": "eq:theta-twist-translates"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "lem:theta-bounds",
+      "via": "eq:theta-support"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "lem:theta-bounds",
+      "via": "eq:theta-coefficient-bound"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "lem:reflection",
+      "via": "eq:reflection"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "sec:reflection",
+      "via": "eq:residual-quadratic-factor"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "sec:reflection",
+      "via": "eq:theta-weight"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "lem:theta-realization",
+      "via": "eq:T-theta"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "sec:outline",
+      "via": "eq:intro-theta-coefficients"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "lem:theta-bounds",
+      "via": "eq:theta-weight-decay"
+    },
+    {
+      "from": "app:weights",
+      "to": "sec:reflection",
+      "via": "sec:reflection"
+    },
+    {
+      "from": "app:weights",
+      "to": "sec:initialization",
+      "via": "sec:initialization"
+    },
+    {
+      "from": "app:weights",
+      "to": "sec:transfer-proof",
+      "via": "sec:transfer-proof"
+    },
+    {
+      "from": "app:weights",
+      "to": "lem:smooth",
+      "via": "eq:smooth-separation"
+    },
+    {
+      "from": "app:weights",
+      "to": "lem:smooth",
+      "via": "lem:smooth"
+    },
+    {
+      "from": "app:weights",
+      "to": "lem:smooth-mean-square",
+      "via": "eq:coupled-mean-square"
+    },
+    {
+      "from": "app:weights",
+      "to": "lem:recombine",
+      "via": "eq:integral-mean-square"
+    }
+  ],
+  "section_edges": [
+    {
+      "from": "app:weights",
+      "to": "sec:initialization"
+    },
+    {
+      "from": "app:weights",
+      "to": "sec:reflection"
+    },
+    {
+      "from": "app:weights",
+      "to": "sec:transfer-proof"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "sec:descent"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "sec:initialization"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "sec:outline"
+    },
+    {
+      "from": "sec:arithmetic",
+      "to": "sec:reflection"
+    },
+    {
+      "from": "sec:descent",
+      "to": "sec:initialization"
+    },
+    {
+      "from": "sec:descent",
+      "to": "sec:reduction"
+    },
+    {
+      "from": "sec:descent",
+      "to": "sec:reflection"
+    },
+    {
+      "from": "sec:descent",
+      "to": "sec:transfer-proof"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "app:weights"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "sec:arithmetic"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "sec:outline"
+    },
+    {
+      "from": "sec:initialization",
+      "to": "sec:reduction"
+    },
+    {
+      "from": "sec:intro",
+      "to": "app:weights"
+    },
+    {
+      "from": "sec:intro",
+      "to": "sec:arithmetic"
+    },
+    {
+      "from": "sec:intro",
+      "to": "sec:descent"
+    },
+    {
+      "from": "sec:intro",
+      "to": "sec:initialization"
+    },
+    {
+      "from": "sec:intro",
+      "to": "sec:outline"
+    },
+    {
+      "from": "sec:intro",
+      "to": "sec:reduction"
+    },
+    {
+      "from": "sec:intro",
+      "to": "sec:reflection"
+    },
+    {
+      "from": "sec:intro",
+      "to": "sec:transfer-proof"
+    },
+    {
+      "from": "sec:outline",
+      "to": "sec:arithmetic"
+    },
+    {
+      "from": "sec:outline",
+      "to": "sec:descent"
+    },
+    {
+      "from": "sec:outline",
+      "to": "sec:initialization"
+    },
+    {
+      "from": "sec:outline",
+      "to": "sec:intro"
+    },
+    {
+      "from": "sec:outline",
+      "to": "sec:reduction"
+    },
+    {
+      "from": "sec:outline",
+      "to": "sec:reflection"
+    },
+    {
+      "from": "sec:outline",
+      "to": "sec:transfer-proof"
+    },
+    {
+      "from": "sec:reduction",
+      "to": "sec:descent"
+    },
+    {
+      "from": "sec:reduction",
+      "to": "sec:initialization"
+    },
+    {
+      "from": "sec:reduction",
+      "to": "sec:intro"
+    },
+    {
+      "from": "sec:reduction",
+      "to": "sec:outline"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "app:weights"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "sec:arithmetic"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "sec:descent"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "sec:initialization"
+    },
+    {
+      "from": "sec:reflection",
+      "to": "sec:outline"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "app:weights"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "sec:descent"
+    },
+    {
+      "from": "sec:transfer-proof",
+      "to": "sec:initialization"
+    }
+  ],
+  "dependents": {
+    "thm:ms": [
+      "thm:main",
+      "prop:poisson-reduction",
+      "sec:intro",
+      "sec:outline",
+      "sec:reduction",
+      "sec:initialization",
+      "sec:descent"
+    ],
+    "sec:reduction": [
+      "thm:main",
+      "thm:ms",
+      "sec:intro",
+      "sec:outline"
+    ],
+    "thm:main": [
+      "thm:ms",
+      "sec:intro",
+      "sec:outline",
+      "sec:reduction"
+    ],
+    "prop:poisson-reduction": [
+      "thm:ms",
+      "sec:initialization",
+      "sec:descent"
+    ],
+    "prop:canonical": [
+      "thm:ms",
+      "sec:outline",
+      "sec:descent"
+    ],
+    "sec:arithmetic": [
+      "lem:arithmetic",
+      "lem:reflection",
+      "lem:reflection-uniformity",
+      "lem:theta-bounds",
+      "sec:intro",
+      "sec:outline",
+      "sec:initialization",
+      "sec:reflection"
+    ],
+    "lem:arithmetic": [
+      "lem:remove-exclusions",
+      "prop:poisson-reduction",
+      "lem:squarefree-completed",
+      "lem:first-transfer",
+      "lem:arithmetic-poisson",
+      "sec:initialization",
+      "sec:reflection",
+      "sec:transfer-proof",
+      "sec:arithmetic"
+    ],
+    "lem:poisson": [
+      "prop:poisson-reduction",
+      "lem:first-transfer",
+      "lem:arithmetic-poisson",
+      "sec:initialization",
+      "sec:transfer-proof"
+    ],
+    "sec:initialization": [
+      "prop:poisson-reduction",
+      "sec:intro",
+      "sec:outline",
+      "app:weights"
+    ],
+    "lem:remove-exclusions": [
+      "prop:poisson-reduction",
+      "lem:second-transfer",
+      "sec:initialization",
+      "sec:descent",
+      "sec:transfer-proof"
+    ],
+    "lem:smooth-mean-square": [
+      "prop:poisson-reduction",
+      "lem:first-transfer",
+      "lem:second-transfer",
+      "sec:initialization",
+      "sec:transfer-proof",
+      "app:weights"
+    ],
+    "eq:energy": [
+      "prop:canonical",
+      "prop:transfer",
+      "sec:outline",
+      "sec:descent",
+      "sec:transfer-proof"
+    ],
+    "lem:cube-reduction": [
+      "prop:canonical",
+      "sec:descent"
+    ],
+    "prop:transfer": [
+      "prop:canonical",
+      "lem:first-transfer",
+      "lem:second-transfer",
+      "sec:outline",
+      "sec:descent",
+      "sec:transfer-proof"
+    ],
+    "sec:descent": [
+      "prop:R",
+      "lem:cube-reduction",
+      "lem:theta-realization",
+      "lem:reflection",
+      "lem:reflection-uniformity",
+      "lem:theta-bounds",
+      "sec:intro",
+      "sec:outline",
+      "sec:reduction",
+      "sec:reflection",
+      "sec:transfer-proof",
+      "sec:arithmetic"
+    ],
+    "lem:squarefree-completed": [
+      "prop:R",
+      "sec:reflection"
+    ],
+    "prop:R": [
+      "lem:cube-reduction",
+      "sec:outline",
+      "sec:descent",
+      "sec:reflection"
+    ],
+    "lem:second-transfer": [
+      "prop:transfer",
+      "sec:descent",
+      "sec:transfer-proof"
+    ],
+    "lem:first-transfer": [
+      "prop:transfer",
+      "sec:descent",
+      "sec:transfer-proof"
+    ],
+    "sec:outline": [
+      "lem:theta-realization",
+      "lem:reflection",
+      "lem:reflection-uniformity",
+      "lem:theta-bounds",
+      "sec:intro",
+      "sec:reduction",
+      "sec:initialization",
+      "sec:reflection",
+      "sec:arithmetic"
+    ],
+    "sec:reflection": [
+      "lem:reflection",
+      "lem:reflection-uniformity",
+      "lem:theta-bounds",
+      "lem:squarefree-completed",
+      "sec:intro",
+      "sec:outline",
+      "sec:descent",
+      "sec:arithmetic",
+      "app:weights"
+    ],
+    "lem:theta-realization": [
+      "lem:reflection",
+      "lem:reflection-uniformity",
+      "lem:theta-bounds",
+      "sec:reflection",
+      "sec:arithmetic"
+    ],
+    "lem:theta-bounds": [
+      "lem:reflection",
+      "lem:reflection-uniformity",
+      "lem:squarefree-completed",
+      "sec:reflection",
+      "sec:arithmetic"
+    ],
+    "lem:reflection-uniformity": [
+      "lem:reflection",
+      "lem:theta-bounds",
+      "lem:squarefree-completed",
+      "sec:outline",
+      "sec:reflection",
+      "sec:arithmetic"
+    ],
+    "lem:reflection": [
+      "lem:reflection-uniformity",
+      "lem:theta-bounds",
+      "lem:squarefree-completed",
+      "sec:outline",
+      "sec:reflection",
+      "sec:arithmetic"
+    ],
+    "lem:smooth": [
+      "lem:squarefree-completed",
+      "lem:smooth-mean-square",
+      "sec:reflection",
+      "app:weights"
+    ],
+    "app:weights": [
+      "lem:squarefree-completed",
+      "sec:intro",
+      "sec:reflection"
+    ],
+    "lem:quadratic": [
+      "lem:squarefree-completed",
+      "sec:reflection"
+    ],
+    "lem:recombine": [
+      "lem:squarefree-completed",
+      "sec:reflection",
+      "app:weights"
+    ],
+    "sec:transfer-proof": [
+      "lem:arithmetic-poisson",
+      "lem:second-transfer",
+      "sec:intro",
+      "sec:outline",
+      "sec:descent",
+      "app:weights"
+    ],
+    "lem:arithmetic-poisson": [
+      "lem:second-transfer",
+      "sec:transfer-proof"
+    ]
+  },
+  "undefined_refs": [],
+  "duplicate_labels": [],
+  "bibliography_keys": [
+    "AKS04",
+    "BG17",
+    "BIMS17",
+    "BR18",
+    "BGL",
+    "Dav00",
+    "DR",
+    "EKN20",
+    "Ford02",
+    "FLN10",
+    "Galbraith12",
+    "GZ23",
+    "GL",
+    "Gro13",
+    "Gru74",
+    "Had96",
+    "Has50",
+    "HB95",
+    "HB00",
+    "HBP79",
+    "Hec20",
+    "IK04",
+    "Kani11",
+    "Kor58",
+    "KLMS20",
+    "Kub69",
+    "Lan03",
+    "Lit12",
+    "Lit28",
+    "LZZ26",
+    "MM09",
+    "Mil76",
+    "MV07",
+    "MS02",
+    "DLMF",
+    "OpenAI26",
+    "Page35",
+    "Pat77",
+    "PY19",
+    "PY20",
+    "Rie59",
+    "Rod56",
+    "Sie35",
+    "Tat51",
+    "Tit30",
+    "VP96",
+    "VP99",
+    "Vin58",
+    "Vin85",
+    "Wei73",
+    "Yos87"
+  ],
+  "uncited_bibliography_keys": [
+    "GZ23",
+    "LZZ26",
+    "Page35",
+    "Sie35",
+    "Tat51"
+  ],
+  "cited_keys_without_bibitem": []
+}

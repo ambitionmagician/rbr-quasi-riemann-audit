@@ -1,0 +1,95 @@
+flowchart TD
+  N0["Theorem 1.1<br/>thm:main"]
+  N1["Corollary 1.2<br/>cor:primes-ap"]
+  N2["Proposition 3.1<br/>thm:ms"]
+  N3["Lemma 4.1<br/>lem:arithmetic"]
+  N4["Lemma 4.2<br/>lem:poisson"]
+  N5["Definition 4.3<br/>eq:energy"]
+  N6["Lemma 4.4<br/>lem:remove-exclusions"]
+  N7["Proposition 4.5<br/>prop:poisson-reduction"]
+  N8["Proposition 5.1<br/>prop:canonical"]
+  N9["Proposition 5.2<br/>prop:R"]
+  N10["Lemma 5.3<br/>lem:cube-reduction"]
+  N11["Proposition 5.4<br/>prop:transfer"]
+  N12["Lemma 6.1<br/>lem:theta-realization"]
+  N13["Proposition 6.2<br/>lem:reflection"]
+  N14["Lemma 6.3<br/>lem:reflection-uniformity"]
+  N15["Lemma 6.4<br/>lem:theta-bounds"]
+  N16["Lemma 6.5<br/>lem:quadratic"]
+  N17["Lemma 6.6<br/>lem:squarefree-completed"]
+  N18["Lemma 7.1<br/>lem:first-transfer"]
+  N19["Lemma 7.2<br/>lem:arithmetic-poisson"]
+  N20["Lemma 7.3<br/>lem:second-transfer"]
+  N21["Lemma B.1<br/>lem:smooth"]
+  N22["Lemma B.2<br/>lem:smooth-mean-square"]
+  N23["Lemma B.3<br/>lem:recombine"]
+  N0 --> N2
+  N0 --> N2
+  N2 --> N0
+  N2 --> N7
+  N2 --> N8
+  N2 --> N7
+  N2 --> N7
+  N6 --> N3
+  N7 --> N2
+  N7 --> N4
+  N7 --> N3
+  N7 --> N3
+  N7 --> N3
+  N7 --> N6
+  N7 --> N22
+  N7 --> N2
+  N8 --> N5
+  N8 --> N10
+  N8 --> N11
+  N8 --> N11
+  N8 --> N11
+  N8 --> N10
+  N9 --> N17
+  N10 --> N9
+  N11 --> N5
+  N11 --> N20
+  N11 --> N18
+  N13 --> N12
+  N13 --> N15
+  N13 --> N15
+  N13 --> N15
+  N13 --> N12
+  N13 --> N14
+  N13 --> N15
+  N14 --> N13
+  N14 --> N12
+  N14 --> N15
+  N14 --> N15
+  N14 --> N15
+  N14 --> N13
+  N14 --> N12
+  N14 --> N15
+  N15 --> N12
+  N15 --> N13
+  N15 --> N12
+  N15 --> N14
+  N15 --> N13
+  N17 --> N3
+  N17 --> N14
+  N17 --> N13
+  N17 --> N15
+  N17 --> N15
+  N17 --> N21
+  N17 --> N16
+  N17 --> N23
+  N18 --> N11
+  N18 --> N4
+  N18 --> N3
+  N18 --> N3
+  N18 --> N22
+  N19 --> N4
+  N19 --> N3
+  N19 --> N3
+  N19 --> N3
+  N20 --> N11
+  N20 --> N19
+  N20 --> N6
+  N20 --> N22
+  N22 --> N21
+  N22 --> N21

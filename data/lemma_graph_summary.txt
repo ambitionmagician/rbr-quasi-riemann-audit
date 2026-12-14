@@ -1,0 +1,74 @@
+Sections: 9  Items: 24  Refs: 348  Citations: 99
+
+SECTION ITEMS (number | label | section | outgoing item refs)
+Theorem 1.1 | thm:main | sec:intro | 3.1 (eq:ms); 3.1 (thm:ms); sec:reduction (eq:mobius-saving)
+Corollary 1.2 | cor:primes-ap | sec:intro | -
+Proposition 3.1 | thm:ms | sec:reduction | sec:reduction (eq:mobius-saving); 1.1 (thm:main); 4.5 (eq:initial-scales); 5.1 (prop:canonical); 4.5 (eq:auxiliary-target); 4.5 (prop:poisson-reduction)
+Lemma 4.1 | lem:arithmetic | sec:initialization | sec:arithmetic (eq:quadratic-gaussian)
+Lemma 4.2 | lem:poisson | sec:initialization | -
+Definition 4.3 | eq:energy | sec:initialization | -
+Lemma 4.4 | lem:remove-exclusions | sec:initialization | 4.1 (eq:crt-a)
+Proposition 4.5 | prop:poisson-reduction | sec:initialization | 3.1 (thm:ms); 4.2 (lem:poisson); 4.1 (eq:convert2); 4.1 (eq:quotient); sec:initialization (eq:initial-paired-gauss); sec:initialization (eq:initial-poisson-rows); sec:initialization (eq:expanded-ms); 4.1 (eq:crt-a); sec:initialization (eq:initial-column-output); 4.4 (lem:remove-exclusions); B.2 (lem:smooth-mean-square); 3.1 (eq:ms)
+Proposition 5.1 | prop:canonical | sec:descent | 4.3 (eq:energy); 5.3 (lem:cube-reduction); 5.4 (prop:transfer); 5.4 (eq:transfer-summary); 5.4 (eq:transfer-scales); 5.3 (eq:cube-reduction)
+Proposition 5.2 | prop:R | sec:descent | sec:descent (eq:completed-twist); 6.6 (lem:squarefree-completed)
+Lemma 5.3 | lem:cube-reduction | sec:descent | sec:descent (eq:T); sec:descent (eq:cube-inverse); 5.2 (prop:R)
+Proposition 5.4 | prop:transfer | sec:descent | 4.3 (eq:energy); 7.3 (lem:second-transfer); 7.1 (lem:first-transfer)
+Lemma 6.1 | lem:theta-realization | sec:reflection | sec:outline (eq:intro-theta-coefficients); sec:descent (eq:T)
+Proposition 6.2 | lem:reflection | sec:reflection | sec:descent (eq:T); sec:reflection (eq:twisted-theta-definition); 6.1 (eq:theta-twist-translates); sec:arithmetic (eq:theta-local-fourier); sec:outline (eq:intro-gauss-sum); sec:arithmetic (eq:ray-fourier); sec:arithmetic (eq:theta-factorized-shifts); sec:reflection (eq:cusp-coefficient-definition); sec:reflection (eq:theta-cusp-representatives); 6.4 (eq:theta-support); 6.4 (eq:theta-coefficient-bound); 6.4 (lem:theta-bounds); sec:reflection (eq:theta-local-factors); sec:arithmetic (eq:ray-multiplier); sec:arithmetic (eq:ray-local-transform); sec:arithmetic (eq:ray-additive-crt); sec:reflection (eq:residual-quadratic-factor); sec:reflection (eq:theta-weight); 6.1 (eq:T-theta); sec:outline (eq:intro-theta-coefficients); sec:arithmetic (eq:bessel-mellin); sec:arithmetic (eq:ray-mellin); sec:arithmetic (eq:theta-cusp-coordinates); sec:arithmetic (eq:general-twisted-theta-definition); sec:arithmetic (eq:theta-cusp-automorphy); sec:arithmetic (eq:dual-cusp-mellin-series); sec:arithmetic (eq:theta-mellin-functional-equation); sec:arithmetic (eq:theta-mellin-inversion); 6.3 (lem:reflection-uniformity); sec:arithmetic (eq:ray-kernel); 6.4 (eq:theta-weight-decay)
+Lemma 6.3 | lem:reflection-uniformity | sec:reflection | 6.2 (lem:reflection); sec:reflection (eq:twisted-theta-definition); 6.1 (eq:theta-twist-translates); sec:arithmetic (eq:theta-local-fourier); sec:outline (eq:intro-gauss-sum); sec:arithmetic (eq:ray-fourier); sec:arithmetic (eq:theta-factorized-shifts); sec:reflection (eq:cusp-coefficient-definition); sec:reflection (eq:theta-cusp-representatives); 6.4 (eq:theta-support); 6.4 (eq:theta-coefficient-bound); 6.4 (lem:theta-bounds); sec:reflection (eq:theta-local-factors); sec:arithmetic (eq:ray-multiplier); sec:arithmetic (eq:ray-local-transform); sec:arithmetic (eq:ray-additive-crt); 6.2 (eq:reflection); sec:reflection (eq:residual-quadratic-factor); sec:reflection (eq:theta-weight); sec:descent (eq:T); 6.1 (eq:T-theta); sec:outline (eq:intro-theta-coefficients); sec:arithmetic (eq:bessel-mellin); sec:arithmetic (eq:ray-mellin); sec:arithmetic (eq:theta-cusp-coordinates); sec:arithmetic (eq:general-twisted-theta-definition); sec:arithmetic (eq:theta-cusp-automorphy); sec:arithmetic (eq:dual-cusp-mellin-series); sec:arithmetic (eq:theta-mellin-functional-equation); sec:arithmetic (eq:theta-mellin-inversion); sec:arithmetic (eq:ray-kernel); 6.4 (eq:theta-weight-decay)
+Lemma 6.4 | lem:theta-bounds | sec:reflection | sec:reflection (eq:twisted-theta-definition); 6.1 (eq:theta-twist-translates); sec:arithmetic (eq:theta-local-fourier); sec:outline (eq:intro-gauss-sum); sec:arithmetic (eq:ray-fourier); sec:arithmetic (eq:theta-factorized-shifts); sec:reflection (eq:cusp-coefficient-definition); sec:reflection (eq:theta-cusp-representatives); sec:reflection (eq:theta-local-factors); sec:arithmetic (eq:ray-multiplier); sec:arithmetic (eq:ray-local-transform); sec:arithmetic (eq:ray-additive-crt); 6.2 (eq:reflection); sec:reflection (eq:residual-quadratic-factor); sec:reflection (eq:theta-weight); sec:descent (eq:T); 6.1 (eq:T-theta); sec:outline (eq:intro-theta-coefficients); sec:arithmetic (eq:bessel-mellin); sec:arithmetic (eq:ray-mellin); sec:arithmetic (eq:theta-cusp-coordinates); sec:arithmetic (eq:general-twisted-theta-definition); sec:arithmetic (eq:theta-cusp-automorphy); sec:arithmetic (eq:dual-cusp-mellin-series); sec:arithmetic (eq:theta-mellin-functional-equation); sec:arithmetic (eq:theta-mellin-inversion); 6.3 (lem:reflection-uniformity); sec:arithmetic (eq:ray-kernel); 6.2 (lem:reflection)
+Lemma 6.5 | lem:quadratic | sec:reflection | -
+Lemma 6.6 | lem:squarefree-completed | sec:reflection | 4.1 (eq:recip); 6.3 (lem:reflection-uniformity); 6.2 (eq:reflection); 6.4 (eq:theta-support); 6.4 (lem:theta-bounds); sec:reflection (eq:prepared-theta-sum); B.1 (lem:smooth); app:weights (eq:smooth-pointwise); 6.5 (lem:quadratic); B.3 (eq:integral-mean-square); sec:reflection (eq:theta-separated-columns); sec:reflection (eq:prepared-mean-square); sec:reflection (eq:auxiliary-conductor-bound)
+Lemma 7.1 | lem:first-transfer | sec:transfer-proof | 5.4 (prop:transfer); 4.2 (lem:poisson); 4.1 (eq:convert1); 4.1 (eq:quotient); B.2 (lem:smooth-mean-square)
+Lemma 7.2 | lem:arithmetic-poisson | sec:transfer-proof | 4.2 (lem:poisson); 4.1 (eq:convert2); 4.1 (eq:quotient); 4.1 (eq:crt-a); sec:transfer-proof (eq:common-poisson-output)
+Lemma 7.3 | lem:second-transfer | sec:transfer-proof | 5.4 (eq:transfer-summary); 7.2 (lem:arithmetic-poisson); sec:transfer-proof (eq:common-poisson-output); sec:transfer-proof (eq:first-transfer-forms); 4.4 (lem:remove-exclusions); sec:transfer-proof (eq:child-column-lower-bound); B.2 (lem:smooth-mean-square)
+Lemma B.1 | lem:smooth | app:weights | -
+Lemma B.2 | lem:smooth-mean-square | app:weights | B.1 (eq:smooth-separation); B.1 (lem:smooth)
+Lemma B.3 | lem:recombine | app:weights | -
+
+SECTION EDGES
+  B -> 4
+  B -> 6
+  B -> 7
+  A -> 5
+  A -> 4
+  A -> 2
+  A -> 6
+  5 -> 4
+  5 -> 3
+  5 -> 6
+  5 -> 7
+  4 -> B
+  4 -> A
+  4 -> 2
+  4 -> 3
+  1 -> B
+  1 -> A
+  1 -> 5
+  1 -> 4
+  1 -> 2
+  1 -> 3
+  1 -> 6
+  1 -> 7
+  2 -> A
+  2 -> 5
+  2 -> 4
+  2 -> 1
+  2 -> 3
+  2 -> 6
+  2 -> 7
+  3 -> 5
+  3 -> 4
+  3 -> 1
+  3 -> 2
+  6 -> B
+  6 -> A
+  6 -> 5
+  6 -> 4
+  6 -> 2
+  7 -> B
+  7 -> 5
+  7 -> 4
+
+Bibliography keys: 51; cited: 46
+Uncited bibliography keys: GZ23, LZZ26, Page35, Sie35, Tat51

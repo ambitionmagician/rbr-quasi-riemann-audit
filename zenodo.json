@@ -1,0 +1,44 @@
+{
+  "title": "RBR Audit Package: The Quasi-Riemann Hypothesis",
+  "description": "<p>Automated triage of the OpenAI Math Release preprint <em>The Quasi-Riemann Hypothesis</em> (5 October 2026). All source papers are unrefereed preprints. This audit is automated triage, not verification of correctness.</p><p>The package contains an audit report (DOCX and PDF), four working Python scripts (a shared LaTeX lemma-graph parser plus arithmetic, exponent-ledger and idoneal-list checkers), their data outputs, and citation metadata. It records what was read, what was checked by machine (747 arithmetic checks, 25 exponent-ledger checks, 65 idoneal numbers scanned over n = 1..1848), what was not checked, and a ranked list of open proof obligations. No text from the source paper is redistributed.</p>",
+  "creators": [
+    {
+      "name": "Jensen, Brent Allen",
+      "affiliation": "Radical Blueprinting Research",
+      "orcid": "0009-0007-1004-0742"
+    }
+  ],
+  "keywords": [
+    "quasi-Riemann hypothesis",
+    "number theory",
+    "zeta functions",
+    "Dirichlet L-functions",
+    "proof audit",
+    "automated triage",
+    "reproducible research"
+  ],
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-14",
+  "access_right": "open",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "notes": "Licensed CC-BY-4.0. Triage audit, not verification. Source preprint not redistributed.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/ambitionmagician/rbr-quasi-riemann-audit",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "contributors": [],
+  "references": [
+    "OpenAI, \"The Quasi-Riemann Hypothesis\", OpenAI Math Release preprint, 5 October 2026, https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf"
+  ],
+  "doi": "10.5281/zenodo.25216626"
+}

@@ -1,0 +1,10 @@
+Euler list entries: 65 (expected 65)
+All 65 listed numbers have class-group exponent dividing 2: True
+  largest class numbers in the list: n=840: h=16, n=1320: h=16, n=1365: h=16, n=1848: h=16, n=105: h=8
+Scan n=1..1848 with the same criterion: 65 numbers; equals Euler's list: True
+  n=11: D=-44, h=3, ambiguous=1, exponent<=2: False
+  n=14: D=-56, h=4, ambiguous=2, exponent<=2: False
+  n=1848: D=-7392, h=16, ambiguous=16, exponent<=2: True
+  n=1849: D=-7396, h=22, ambiguous=2, exponent<=2: False
+  (11 and 14 fail the criterion; 1848 is the largest listed number.)
+STATUS: PASS

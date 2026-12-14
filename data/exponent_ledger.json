@@ -1,0 +1,131 @@
+{
+  "total": 25,
+  "failures": 0,
+  "checks": [
+    {
+      "name": "1. Prop 3.1 target D^{2+theta+eps} = D^{1+eps} H",
+      "ok": true,
+      "detail": "H = D^(1+theta); exponents 2+theta+eps vs 1+eps+(1+theta)"
+    },
+    {
+      "name": "2a. first square term D^{1+eps} H^{5/6} = D^{11/6+5 theta/6+eps}",
+      "ok": true,
+      "detail": "sqrt gives 11/12 + 5 theta/12 + eps/2"
+    },
+    {
+      "name": "2b. second square term D^2 H^{-1/3} = D^{5/3-theta/3}",
+      "ok": true,
+      "detail": "sqrt gives 5/6 - theta/6"
+    },
+    {
+      "name": "2c. 5/6 - theta/6 <= 11/12 for 0 < theta <= 1/10",
+      "ok": true,
+      "detail": "worst case theta=1/10: exponent 5/6 - 1/60 = 49/60 = 0.8167 <= 0.9167"
+    },
+    {
+      "name": "2d. condition 5 theta/12 <= eps/2 is theta <= 6 eps/5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "2e. 0<theta<=min(1/10, 6 eps/5) yields |A_1| << D^{11/12+eps}",
+      "ok": true,
+      "detail": "sample eps values; theta chosen as min(1/10, 6eps/5)"
+    },
+    {
+      "name": "2f. exponent loss from Landau J ~ Y/log Y is D^{0} up to D^{eps/2}",
+      "ok": true,
+      "detail": "D^{2+theta+eps}/Y = D^{11/6+5 theta/6+eps}"
+    },
+    {
+      "name": "3a. H_range = D^2/H = D^{1-theta}",
+      "ok": true,
+      "detail": "difference=0"
+    },
+    {
+      "name": "3b. at X=D, H_range + H_range^2/X <= 2 D^{1-theta} for 0<theta<=1",
+      "ok": true,
+      "detail": "H_range^2/X = D^{1-2theta} <= D^{1-theta}; sqrt(D^2 * bound) <= D^{2-theta}"
+    },
+    {
+      "name": "3c. heuristic bound after multiplying by X=D: D^{2-theta} <= D^2",
+      "ok": true,
+      "detail": "theta >= 0"
+    },
+    {
+      "name": "4a. X^2/H_range^2 = D^{2 theta}",
+      "ok": true,
+      "detail": "difference=0"
+    },
+    {
+      "name": "4b. min(D, D^{2theta}) = D^{2theta} for 0<theta<=1/10",
+      "ok": true,
+      "detail": "2theta <= 1/5 < 1"
+    },
+    {
+      "name": "4c. H_c = D^{2 theta/3}",
+      "ok": true,
+      "detail": "cube root of D^{2theta}"
+    },
+    {
+      "name": "4d. H_range^2 H_c^3 / X = D = X at basic scales",
+      "ok": true,
+      "detail": "difference=0"
+    },
+    {
+      "name": "5a. short bound if H_c^3=X^2/H_range^2: H_range + F X",
+      "ok": true,
+      "detail": "difference=0"
+    },
+    {
+      "name": "5b. short bound if H_c^3=X: H_range + H_range^2 F",
+      "ok": true,
+      "detail": "difference=0"
+    },
+    {
+      "name": "5c. both cases <= 2 Sigma when H_range <= Sigma = X F",
+      "ok": true,
+      "detail": "case (i): H_range + Sigma; case (ii): H_range^2 F <= X F = Sigma because H_range^2 <= X"
+    },
+    {
+      "name": "6a. H_range L_b/(Sigma F) = H_range/(N(b)^3 F^2)",
+      "ok": true,
+      "detail": "difference=0"
+    },
+    {
+      "name": "6b. H_range (H_range/Sigma)^2 = H_range^3/(X^2 F^2)",
+      "ok": true,
+      "detail": "difference=0"
+    },
+    {
+      "name": "6c. N(b)^3 > H_c^3 = X^2/H_range^2 implies H_range/(N(b)^3 F^2) < H_range^3/(X^2 F^2)",
+      "ok": true,
+      "detail": "equality at N(b)^3 = H_c^3, strict for N(b) > H_c"
+    },
+    {
+      "name": "7. j = ceil(C_0/kappa) = ceil(4/theta) steps suffice (C_0=2, kappa=theta/2)",
+      "ok": true,
+      "detail": "theta=1/10: j=40, residual exponent -2; theta=1/20: j=80, residual exponent -2; theta=1/100: j=400, residual exponent -2"
+    },
+    {
+      "name": "8a. C D^2/(H B^2) = C D^{1-theta}/B^2",
+      "ok": true,
+      "detail": "difference=0"
+    },
+    {
+      "name": "8b. (C D^{1-theta}/B^2)/(D/B) = C D^{-theta}/B",
+      "ok": true,
+      "detail": "difference=0"
+    },
+    {
+      "name": "8c. with kappa=theta/2 and D >= C^{2/theta}, C D^{-theta} <= D^{-theta/2}",
+      "ok": true,
+      "detail": "choose D large enough; constants absorbed into implied constant"
+    },
+    {
+      "name": "8d. Sigma = D/B <= D <= D^{C_0}=D^2",
+      "ok": true,
+      "detail": "B >= 1, C_0=2"
+    }
+  ]
+}
